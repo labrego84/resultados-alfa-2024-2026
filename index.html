@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/600.css">
+<title>Alfabetización Académica · Resultados de cursada 2024-2026</title>
+<style>
+:root{--upe:#002C77;--color-fg:#1d1d1b;--color-fg-muted:#5c5c60;--color-bg:#ffffff;--color-panel:#f6f8fb;--color-border-line:#dfe4ec;--color-bad:#b8372b;
+--font-sans:"Gotham","Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--font-serif:var(--font-sans);
+--fs-caption:12.5px;--fs-body:15px;--fs-heading:19px;--fs-title:30px;--fw-medium:600;
+--gap-xs:4px;--gap-sm:8px;--gap-md:14px;--gap-lg:20px;--gap-xl:36px;--pad-xs:4px;--pad-sm:8px;--pad-lg:18px;--radius:6px;
+--chart-muted:#c8ccd4;--chart-grid:#e9edf3;--chart-axis:#b4bac6;--text-secondary:#5c5c60;--surface-popover:#ffffff;--border:#d3d9e3;--shadow-popover:0 4px 14px rgba(0,0,0,.12);
+--c-promo:#002C77;--c-reg:#7f9fcf;--c-insuf:#b8372b;--c-aband:#e39a3b;--c-aus:#c8c8cc;--c-ps:#002C77;--c-sc:#56ACDE;
+--car-Com:#6094C6;--car-GA:#1573A3;--car-Log:#783B8A;--car-Tur:#CE78A5;--car-DS:#E3AE53;--car-HyS:#5EA39B;--car-MIX:#9A999E;--car-SD:#c8c8cc}
+.aa-band{display:flex;height:8px;border-radius:2px;overflow:hidden}.aa-band i{flex:1}
+.aa-hex{display:inline-block;width:11px;height:12px;margin-right:6px;vertical-align:-1px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.aa-tagline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--gap-sm);font-size:var(--fs-caption);color:var(--upe);margin-top:var(--gap-sm)}
+.aa-note{font-size:var(--fs-caption);color:var(--color-fg-muted);border-left:3px solid var(--upe);padding:6px 10px;background:var(--color-panel);margin:0;line-height:1.45;max-width:62em}
+body{margin:0;background:var(--color-bg);color:var(--color-fg)}
+.aa-page{max-width:1100px;margin:0 auto;padding:28px 20px 48px}
+.aa{display:flex;flex-direction:column;gap:var(--gap-xl);font-family:var(--font-sans);color:var(--color-fg)}
+.aa-head h1{font-family:var(--font-sans);font-weight:600;color:var(--upe);font-size:var(--fs-title);margin:0 0 var(--gap-xs);line-height:1.2}
+.aa-sub{color:var(--color-fg-muted);font-size:var(--fs-caption);margin:0 0 var(--gap-md)}
+.aa-lead{font-size:var(--fs-heading);line-height:1.45;margin:0;max-width:60em}
+.aa-lead b,.aa-note b{font-variant-numeric:tabular-nums}
+.aa-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--gap-md)}
+.aa-card{border-top:3px solid var(--upe);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--radius);padding:var(--pad-lg)}
+.aa-k-label{font-size:var(--fs-caption);color:var(--color-fg-muted)}
+.aa-k-val{font-family:var(--font-sans);font-weight:600;color:var(--upe);font-size:var(--fs-title);font-variant-numeric:tabular-nums;margin:var(--gap-xs) 0;line-height:1.1}
+.aa-k-foot{font-size:var(--fs-caption);color:var(--color-fg-muted)}
+.aa-sec{display:flex;flex-direction:column;gap:var(--gap-lg)}
+.aa-sec h2{color:var(--upe);font-size:var(--fs-heading);font-weight:var(--fw-medium);margin:0}
+.aa-sec p.aa-p,.aa-desc{color:var(--color-fg-muted);font-size:var(--fs-body);margin:0;max-width:62em;line-height:1.5}
+.aa-sec p.aa-p b{color:var(--color-fg)}
+.aa-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--gap-lg)}
+.aa-card h3{font-size:var(--fs-body);font-weight:var(--fw-medium);margin:0 0 var(--gap-xs)}
+.aa-card .aa-desc{font-size:var(--fs-caption);margin-bottom:var(--gap-sm)}
+.aa-chart{position:relative;width:100%}
+.aa-chart svg{display:block;overflow:visible}
+.aa-chart text{fill:var(--text-secondary);font-size:var(--fs-caption);font-family:var(--font-sans)}
+.aa-chart text.aa-vlab{fill:var(--color-fg)}
+.aa-tip{position:absolute;pointer-events:none;background:var(--surface-popover);border:1px solid var(--border);box-shadow:var(--shadow-popover);border-radius:var(--radius);padding:var(--pad-xs) var(--pad-sm);font-size:var(--fs-caption);color:var(--color-fg);max-width:260px;z-index:5;line-height:1.4}
+.aa-hb{display:flex;flex-direction:column;gap:var(--gap-sm);position:relative}
+.aa-hb-row{display:grid;grid-template-columns:minmax(90px,30%) 1fr auto;gap:var(--gap-sm);align-items:center;font-size:var(--fs-caption)}
+.aa-hb-lab small{display:block;color:var(--color-fg-muted)}
+.aa-hb-track{height:16px;background:var(--chart-grid);border-radius:3px;position:relative;overflow:hidden;display:flex}
+.aa-hb-track > div{height:100%}
+.aa-hb-val{font-variant-numeric:tabular-nums;min-width:4.5em;text-align:right}
+.aa-legend{display:flex;flex-wrap:wrap;gap:var(--gap-md);font-size:var(--fs-caption);color:var(--color-fg-muted);margin-bottom:var(--gap-sm)}
+.aa-legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--sw)}
+.aa-tabs{display:flex;flex-wrap:wrap;gap:var(--gap-sm);border-bottom:1px solid var(--color-border-line);padding-bottom:var(--gap-sm);position:sticky;top:0;background:var(--color-bg);z-index:10;padding-top:var(--gap-sm)}
+.aa-tabs button,.aa-pills button{font:inherit;font-size:var(--fs-caption);border:1px solid var(--border);background:var(--color-panel);color:var(--color-fg);border-radius:999px;padding:6px 14px;cursor:pointer}
+.aa-tabs button[aria-selected="true"],.aa-pills button[aria-pressed="true"]{background:var(--upe);color:#fff;border-color:var(--upe)}
+.aa-pills{display:flex;flex-wrap:wrap;gap:var(--gap-sm)}
+.aa-tablewrap{overflow-x:auto}
+.aa-table{width:100%;border-collapse:collapse;font-size:var(--fs-caption);font-variant-numeric:tabular-nums}
+.aa-table th,.aa-table td{padding:6px 8px;border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap}
+.aa-table th{color:var(--color-fg-muted);font-weight:var(--fw-medium);vertical-align:bottom;white-space:normal;min-width:60px}
+.aa-table th:first-child,.aa-table td:first-child{text-align:left}
+.aa-foot details{font-size:var(--fs-caption);color:var(--color-fg-muted);line-height:1.5}
+.aa-foot summary{cursor:pointer;color:var(--color-fg);font-size:var(--fs-body)}
+.aa-foot ul{padding-left:1.2em}
+.aa-credit{margin-top:28px;font-size:12px;color:var(--color-fg-muted)}
+[hidden]{display:none!important}
+@media print{.aa-tabs,.aa-pills{display:none}.aa-panel{display:flex!important}.aa-card{border-top:3px solid var(--upe);break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="aa-page"><div class="aa">
+  <header class="aa-head">
+    <div class="aa-band" aria-hidden="true"><i style="background:var(--car-Com)"></i><i style="background:var(--car-GA)"></i><i style="background:var(--car-Log)"></i><i style="background:var(--car-Tur)"></i><i style="background:var(--car-DS)"></i><i style="background:var(--car-HyS)"></i></div>
+    <p class="aa-sub" style="margin-top:14px">Universidad Provincial de Ezeiza · Cátedra de Alfabetización Académica</p>
+    <h1>Resultados de cursada 2024-2026</h1>
+    <p class="aa-sub">Actas de cursada del primer semestre y del segundo cuatrimestre · Sede Ezeiza · Datos anonimizados y agregados</p>
+    <p class="aa-lead" id="lead"></p>
+  </header>
+
+  <nav class="aa-tabs" role="tablist" aria-label="Informes">
+    <button role="tab" data-tab="t1" aria-selected="true">1. Resultados por período</button>
+    <button role="tab" data-tab="t2" aria-selected="false">2. Primeros semestres</button>
+    <button role="tab" data-tab="t3" aria-selected="false">3. Segundos cuatrimestres</button>
+    <button role="tab" data-tab="t4" aria-selected="false">4. Comparación anual</button>
+  </nav>
+
+  <!-- 1 -->
+  <div class="aa-panel aa-sec" id="t1" role="tabpanel">
+    <div class="aa-pills" id="pills"></div>
+    <h2 id="p-title"></h2>
+    <p class="aa-p" id="p-text"></p>
+    <section class="aa-kpis" id="p-kpis"></section>
+    <div class="aa-card">
+      <h3>Condición final de los inscriptos en las actas</h3>
+      <p class="aa-desc">Porcentaje sobre el total de estudiantes registrados en las actas del período.</p>
+      <div class="aa-legend lg-cond"></div>
+      <div class="aa-hb" id="p-cond"></div>
+    </div>
+    <div class="aa-card">
+      <h3 id="p-car-title">Resultados según carrera</h3>
+      <p class="aa-desc" id="p-car-desc"></p>
+      <div class="aa-legend lg-cond"></div>
+      <div class="aa-hb" id="p-car"></div>
+      <p class="aa-note" id="p-car-note" style="margin-top:12px" hidden></p>
+    </div>
+    <div class="aa-grid2">
+      <div class="aa-card">
+        <h3>Según turno</h3>
+        <p class="aa-desc">Condición final por turno de cursada. El valor de la derecha es el porcentaje de inscriptos que aprobó.</p>
+        <div class="aa-hb" id="p-tur"></div>
+      </div>
+      <div class="aa-card">
+        <h3>Distribución de notas</h3>
+        <p class="aa-desc">Estudiantes con nota en el acta (promoción con 7 o más; aprobación con 4).</p>
+        <div class="aa-legend lg-notas"></div>
+        <div class="aa-chart" id="p-notas"></div>
+      </div>
+    </div>
+    <div class="aa-card">
+      <h3>Aprobación por comisión</h3>
+      <p class="aa-desc">Cada punto es una comisión: porcentaje de inscriptos que promocionó o regularizó. La línea marca la mediana. Las comisiones no se identifican.</p>
+      <div class="aa-chart" id="p-dots"></div>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="aa-panel aa-sec" id="t2" role="tabpanel" hidden>
+    <h2>Primeros semestres 2024, 2025 y 2026</h2>
+    <p class="aa-p">La matrícula del primer semestre creció de <b>3.102</b> a <b>3.642</b> estudiantes en actas (un 17 % más). En ese marco, la proporción de inscriptos que aprobó la cursada se mantuvo estable, entre el <b>41,2 %</b> y el <b>43,4 %</b>, y la aprobación entre quienes llegaron a ser evaluados osciló entre el 87 % y el 90 %. La cursada del primer semestre presenta, entonces, resultados sostenidos en un contexto de mayor matrícula.</p>
+    <p class="aa-p">El cambio de 2024 a 2025 se expresa en la composición de quienes no completaron. La suma de ausentes y abandonos apenas varió (54,0 %, 51,0 % y 50,9 %), pero en 2024 predominó el registro como «Ausente» (43,1 %) y desde 2025 crece el registro como «Abandonó» (20,6 % y 21,2 %). Esa redistribución se asocia más a un criterio de carga en las actas que a un cambio en las trayectorias, ya que en 2024 todas las comisiones de Logística registraron como ausentes a quienes no completaron. Por ese motivo, en las comparaciones conviene leer ambas categorías juntas.</p>
+    <section class="aa-kpis" id="ps-kpis"></section>
+    <div class="aa-card">
+      <h3>Condición final por año</h3>
+      <p class="aa-desc">Porcentaje sobre inscriptos en actas.</p>
+      <div class="aa-legend lg-cond"></div>
+      <div class="aa-hb" id="ps-cond"></div>
+    </div>
+    <div class="aa-card">
+      <h3>Aprobación por carrera</h3>
+      <p class="aa-desc">Porcentaje de inscriptos que promocionó o regularizó, en comisiones de una sola carrera. Las comisiones mixtas de 2024 se muestran aparte.</p>
+      <div class="aa-legend lg-anios"></div>
+      <div class="aa-chart" id="ps-car"></div>
+    </div>
+    <p class="aa-p">Por carrera, Comercio Internacional sostiene una aprobación cercana al 47 % en los tres años y Turismo crece de forma continua (42,1 %, 45,5 % y 50,6 %), hasta ubicarse en el primer lugar en 2026. Gestión Aeroportuaria pasa del 37,9 % en 2024 a valores superiores al 45 % en los dos años siguientes. En sentido inverso, Seguridad e Higiene desciende del 44,4 % al 36,8 % en 2025 y se recupera parcialmente en 2026 (39,4 %), y Desarrollo de Software registra en 2026 su valor más bajo (34,8 %) junto con la menor aprobación entre evaluados de los primeros semestres (74,7 %). Logística se mantiene por debajo del promedio del período en los tres años, y en 2025 y 2026 registra la mayor proporción de estudiantes que no completan (57,3 % y 58,4 %). Las siete comisiones mixtas de 2024 presentan la aprobación más baja de ese año (35,8 %).</p>
+    <div class="aa-card aa-tablewrap">
+      <h3>Indicadores por carrera</h3>
+      <p class="aa-desc">Aprobación sobre inscriptos / no completaron / aprobación entre evaluados (%).</p>
+      <table class="aa-table" id="ps-cartab"></table>
+    </div>
+    <div class="aa-grid2">
+      <div class="aa-card">
+        <h3>Aprobación por turno</h3>
+        <p class="aa-desc">Porcentaje de inscriptos que promocionó o regularizó.</p>
+        <div class="aa-legend lg-anios"></div>
+        <div class="aa-chart" id="ps-tur"></div>
+      </div>
+      <div class="aa-card">
+        <h3>Dispersión entre comisiones</h3>
+        <p class="aa-desc">Cada punto es una comisión: porcentaje de inscriptos que aprobó. La línea marca la mediana del año.</p>
+        <div class="aa-chart" id="ps-dots"></div>
+      </div>
+    </div>
+    <div class="aa-card aa-tablewrap">
+      <h3>Indicadores por turno</h3>
+      <p class="aa-desc">Aprobación sobre inscriptos / no completaron / aprobación entre evaluados (%).</p>
+      <table class="aa-table" id="ps-turtab"></table>
+    </div>
+    <p class="aa-p">El turno mañana obtiene en los tres años la proporción más alta de aprobación (entre 50 % y 52 % de los inscriptos), mientras que tarde y noche se ubican entre 32 % y 41 %. La diferencia se concentra en la permanencia y no en el desempeño de quienes son evaluados: en 2026 el turno noche registra la mayor aprobación entre evaluados (93,7 %) pese a tener una de las menores sobre inscriptos. Las diferencias entre comisiones son amplias y estables: en cada año conviven comisiones con el 20 % de aprobación o menos y otras que superan el 65 %. Esa variación, mayor que la observada entre años y entre carreras, señala que la comisión (su turno, su composición, sus prácticas de enseñanza y de registro) interviene en los resultados más que la edición de la cursada.</p>
+  </div>
+
+  <!-- 3 -->
+  <div class="aa-panel aa-sec" id="t3" role="tabpanel" hidden>
+    <h2>Segundos cuatrimestres 2024, 2025 y 2026</h2>
+    <p class="aa-p">La matrícula del segundo cuatrimestre se mantuvo en torno a los 750 estudiantes (732, 771 y 764). La aprobación sobre inscriptos pasó del <b>31,4 %</b> en 2024 al <b>30,6 %</b> en 2025 y descendió al <b>24,0 %</b> en 2026. El descenso de 2026 se expresa en la permanencia: quienes no completaron la cursada llegaron al 71,8 % (43,7 % ausentes y 28,1 % abandonos), frente al 65,3 % y el 61,9 % de los años anteriores. Entre quienes fueron evaluados, en cambio, la aprobación de 2026 (85,1 %) supera a la de 2025 (80,3 %).</p>
+    <section class="aa-kpis" id="sc-kpis"></section>
+    <div class="aa-card">
+      <h3>Condición final por año</h3>
+      <p class="aa-desc">Porcentaje sobre inscriptos en actas.</p>
+      <div class="aa-legend lg-cond"></div>
+      <div class="aa-hb" id="sc-cond"></div>
+    </div>
+    <div class="aa-card">
+      <h3>Aprobación por carrera</h3>
+      <p class="aa-desc">Porcentaje de inscriptos que promocionó o regularizó. En 2024 y 2025, comisiones de una sola carrera; en 2026, aproximación por participación (ver nota).</p>
+      <div class="aa-legend lg-anios-sc"></div>
+      <div class="aa-chart" id="sc-car"></div>
+      <p class="aa-note" style="margin-top:12px">En 2026 todas las comisiones del segundo cuatrimestre reunieron estudiantes de dos o tres carreras, y las actas no indican la carrera de cada estudiante. Por eso, para ese año cada comisión se cuenta en todas las carreras que reúne: los grupos se superponen, sus totales no suman la matrícula y las diferencias entre carreras quedan atenuadas. Los valores de 2026 deben leerse como una aproximación y no son estrictamente comparables con los de 2024 y 2025.</p>
+    </div>
+    <p class="aa-p">Los grupos por carrera del segundo cuatrimestre son reducidos (entre 74 y 160 estudiantes en 2024 y 2025), de modo que las diferencias de pocos puntos no deben sobreinterpretarse. Aun así, Logística presenta la menor aprobación o una de las menores en los tres años (25,7 %, 25,0 % y 21,0 % en la aproximación de 2026), en línea con lo observado en los primeros semestres. Turismo registra en 2025 la aprobación más alta del período (42,1 %) con la menor proporción de estudiantes que no completan (43,0 %), aunque también la menor aprobación entre evaluados (73,9 %). Seguridad e Higiene desciende del 31,7 % al 22,5 % entre 2024 y 2025, el valor más bajo de ese año.</p>
+    <div class="aa-card aa-tablewrap">
+      <h3>Indicadores por carrera</h3>
+      <p class="aa-desc">Aprobación sobre inscriptos / no completaron / aprobación entre evaluados (%). Los valores de 2026 son aproximados.</p>
+      <table class="aa-table" id="sc-cartab"></table>
+    </div>
+    <div class="aa-grid2">
+      <div class="aa-card">
+        <h3>Aprobación por turno</h3>
+        <p class="aa-desc">Porcentaje de inscriptos que promocionó o regularizó.</p>
+        <div class="aa-legend lg-anios"></div>
+        <div class="aa-chart" id="sc-tur"></div>
+      </div>
+      <div class="aa-card">
+        <h3>Dispersión entre comisiones</h3>
+        <p class="aa-desc">Cada punto es una comisión: porcentaje de inscriptos que aprobó. La línea marca la mediana del año.</p>
+        <div class="aa-chart" id="sc-dots"></div>
+      </div>
+    </div>
+    <div class="aa-card aa-tablewrap">
+      <h3>Indicadores por turno</h3>
+      <p class="aa-desc">Aprobación sobre inscriptos / no completaron / aprobación entre evaluados (%).</p>
+      <table class="aa-table" id="sc-turtab"></table>
+    </div>
+    <p class="aa-p">A diferencia del primer semestre, en el segundo cuatrimestre el turno mañana no presenta ventaja: el turno tarde obtiene la mayor aprobación en los tres años (34,5 %, 42,3 % y 28,7 %). En 2026 ninguna comisión superó el 40 % de aprobación sobre inscriptos, cuando en 2024 dos comisiones y en 2025 cuatro se ubicaban por encima del 50 %.</p>
+  </div>
+
+  <!-- 4 -->
+  <div class="aa-panel aa-sec" id="t4" role="tabpanel" hidden>
+    <h2>Comparación anual</h2>
+    <p class="aa-p">Considerando ambos períodos, la cátedra pasó de <b>3.834</b> estudiantes en actas en 2024 a <b>4.406</b> en 2026, y la aprobación anual sobre inscriptos se mantuvo prácticamente igual (39,4 %, 40,5 % y 40,1 %). El primer semestre concentra más del 80 % de la matrícula de cada año y define el resultado anual.</p>
+    <section class="aa-kpis" id="an-kpis"></section>
+    <div class="aa-grid2">
+      <div class="aa-card">
+        <h3>Aprobación sobre inscriptos</h3>
+        <p class="aa-desc">Porcentaje que promocionó o regularizó, por año y período.</p>
+        <div class="aa-legend lg-per"></div>
+        <div class="aa-chart" id="an-apr"></div>
+      </div>
+      <div class="aa-card">
+        <h3>No completaron la cursada</h3>
+        <p class="aa-desc">Porcentaje de ausentes y abandonos sobre inscriptos, por año y período.</p>
+        <div class="aa-legend lg-per"></div>
+        <div class="aa-chart" id="an-nc"></div>
+      </div>
+    </div>
+    <p class="aa-p">La distancia entre ambos períodos se amplía año a año: la aprobación del segundo cuatrimestre se ubicó 9,8 puntos por debajo de la del primer semestre en 2024, 12,1 en 2025 y 19,4 en 2026. La brecha corresponde sobre todo a la permanencia: en el segundo cuatrimestre llega a ser evaluado entre el 28 % y el 38 % de los inscriptos, frente al 46 % a 49 % del primer semestre, mientras que la aprobación entre evaluados difiere en menos de 7 puntos. El segundo cuatrimestre reúne, por lo tanto, la mayor proporción de trayectorias interrumpidas y ofrece una ocasión para revisar las condiciones de acompañamiento en esa cursada.</p>
+    <div class="aa-card">
+      <h3>Aprobación anual por carrera</h3>
+      <p class="aa-desc">Ambos períodos, comisiones de una sola carrera. Las comisiones mixtas se muestran aparte.</p>
+      <div class="aa-legend lg-anios"></div>
+      <div class="aa-chart" id="an-car"></div>
+      <p class="aa-note" style="margin-top:12px">En 2026 los valores por carrera corresponden solo al primer semestre, porque todas las comisiones del segundo cuatrimestre fueron mixtas y se informan en la barra «Mixtas». En 2024, «Mixtas» reúne siete comisiones del primer semestre.</p>
+    </div>
+    <p class="aa-p">En la mirada anual, Comercio Internacional se mantiene en todos los años por encima del 43 % de aprobación y Turismo alcanza en 2026 el valor más alto de la serie (50,6 %). Logística se ubica por debajo del 39 % en los tres años y es la carrera con menor aprobación en 2025 (33,3 %). Seguridad e Higiene y Desarrollo de Software alternan años por encima y por debajo del 40 %, sin una tendencia definida. Las comisiones mixtas obtienen en ambos años valores inferiores a los de todas las carreras (35,8 % en 2024 y 24,0 % en 2026); como en 2026 coinciden con el segundo cuatrimestre, ese valor reúne el efecto del período y no solo el de la composición de las comisiones.</p>
+    <div class="aa-card">
+      <h3>Aprobación anual por turno</h3>
+      <p class="aa-desc">Ambos períodos. Porcentaje de inscriptos que promocionó o regularizó.</p>
+      <div class="aa-legend lg-anios"></div>
+      <div class="aa-chart" id="an-tur"></div>
+    </div>
+    <p class="aa-p">El turno se asocia de manera estable a los resultados anuales. La mañana mantiene una aprobación cercana al 46 % en los tres años, la tarde se ubica entre el 37 % y el 41 % y la noche entre el 32 % y el 35 %. La diferencia se expresa en la permanencia: en el turno noche no completa la cursada entre el 61 % y el 65 % de los inscriptos, frente al 46 % a 49 % de la mañana, mientras que la aprobación entre evaluados de la noche es similar o superior a la de la mañana (90,5 % frente a 90,9 % en 2024; 87,5 % frente a 85,9 % en 2025, y 93,4 % frente a 86,3 % en 2026). La relación no es homogénea entre períodos, ya que en el segundo cuatrimestre la mañana pierde su ventaja y es la tarde la que obtiene los mejores resultados.</p>
+    <div class="aa-card aa-tablewrap">
+      <h3>Indicadores por turno</h3>
+      <p class="aa-desc">Ambos períodos. Aprobación sobre inscriptos / no completaron / aprobación entre evaluados (%).</p>
+      <table class="aa-table" id="an-turtab"></table>
+    </div>
+    <div class="aa-card">
+      <h3>Condición final por año (ambos períodos)</h3>
+      <p class="aa-desc">Porcentaje sobre inscriptos en actas.</p>
+      <div class="aa-legend lg-cond"></div>
+      <div class="aa-hb" id="an-cond"></div>
+    </div>
+    <div class="aa-card aa-tablewrap">
+      <h3>Tabla de síntesis</h3>
+      <table class="aa-table">
+        <thead><tr><th>Período</th><th>Comisiones</th><th>Inscriptos</th><th>% promocionó</th><th>% regular</th><th>% insuficiente</th><th>% abandonó</th><th>% ausente</th><th>% aprobó (sobre inscriptos)</th><th>% aprobó (sobre evaluados)</th><th>Nota promedio</th></tr></thead>
+        <tbody id="an-tab"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer class="aa-foot">
+    <details>
+      <summary>Notas sobre los datos y cómo se calcularon</summary>
+      <ul>
+        <li>Fuente: actas de cursada de Alfabetización Académica exportadas del SIU Guaraní, anonimizadas antes del análisis (se conservaron solo nota, condición y resultado de cada registro). El informe presenta únicamente datos agregados.</li>
+        <li>Primer semestre: las actas figuran en el sistema como «1er Bimestre» de cada año. Segundo cuatrimestre: actas del «2do Cuatrimestre».</li>
+        <li>Se incluyen solo las comisiones de la sede Ezeiza. Las actas de la subsede Tapalqué (2025 y 2026) no forman parte del análisis.</li>
+        <li>Aprobó: condición «Promocionó» o «Regular». Evaluados: estudiantes con nota en el acta (promocionó, regular o insuficiente). No completaron: condición «Abandonó» o «Ausente».</li>
+        <li>La nota promedio se calcula entre evaluados. Se respetó la condición registrada en el acta aun cuando no coincide con la nota (por ejemplo, condición «Regular» con nota de 7 o más, en 105 registros sobre 12.456).</li>
+        <li>Carrera y turno: según el nombre de la comisión. Carreras: Comercio Internacional (Com), Gestión Aeroportuaria (GA), Logística (Log), Turismo (Tur), Desarrollo de Software (DS) y Seguridad e Higiene (HyS o SyH).</li>
+        <li>Comisiones mixtas: las actas no informan la carrera de cada estudiante. Los indicadores por carrera se calculan con comisiones de una sola carrera y las mixtas se informan como grupo propio (siete comisiones del primer semestre 2024 y las 23 del segundo cuatrimestre 2026, todas semipresenciales). Solo para el segundo cuatrimestre 2026 se agrega una aproximación por participación, en la que cada comisión mixta cuenta en todas sus carreras.</li>
+        <li>Una comisión del segundo cuatrimestre 2024 (30 estudiantes) no figura en el listado de nombres de comisión y se informa como «Sin dato de carrera»; tampoco se incluye en el análisis por turno.</li>
+        <li>Los períodos reúnen poblaciones distintas y los datos anonimizados no permiten seguir a cada estudiante entre períodos; las comparaciones son entre cohortes de actas, no trayectorias individuales.</li>
+      </ul>
+    </details>
+  </footer>
+  <div>
+    <div class="aa-band" aria-hidden="true"><i style="background:var(--car-Com)"></i><i style="background:var(--car-GA)"></i><i style="background:var(--car-Log)"></i><i style="background:var(--car-Tur)"></i><i style="background:var(--car-DS)"></i><i style="background:var(--car-HyS)"></i></div>
+    <div class="aa-tagline"><span>Formar personas para la innovación; innovando en la manera de formar personas.</span><span>Universidad Provincial de Ezeiza · Cátedra de Alfabetización Académica</span></div>
+  </div>
+</div></div>
+
+<script>
+const D = {"nombres": {"Com": "Comercio Internacional", "GA": "Gestión Aeroportuaria", "Log": "Logística", "Tur": "Turismo", "DS": "Desarrollo de Software", "HyS": "Seguridad e Higiene"}, "periodos": [{"inscriptos": 3102, "Promocionó": 905, "Regular": 374, "Insuficiente": 146, "Abandonó": 339, "Ausente": 1338, "p_Promocionó": 29.2, "p_Regular": 12.1, "p_Insuficiente": 4.7, "p_Abandonó": 10.9, "p_Ausente": 43.1, "evaluados": 1425, "p_evaluados": 45.9, "aprobados": 1279, "p_aprob_insc": 41.2, "p_aprob_eval": 89.8, "p_promo_eval": 63.5, "nota_prom": 6.91, "nota_med": 7, "comisiones": 52, "id": "PS2024", "tipo": "PS", "anio": 2024, "notas": [{"nota": 1, "n": 3}, {"nota": 2, "n": 141}, {"nota": 3, "n": 2}, {"nota": 4, "n": 44}, {"nota": 5, "n": 105}, {"nota": 6, "n": 188}, {"nota": 7, "n": 317}, {"nota": 8, "n": 260}, {"nota": 9, "n": 225}, {"nota": 10, "n": 140}], "comisiones_dist": [63.8, 45.0, 75.0, 47.5, 32.2, 38.3, 61.0, 42.4, 35.6, 28.3, 71.0, 54.1, 43.1, 29.5, 69.5, 20.0, 42.6, 32.8, 26.2, 25.4, 61.0, 60.7, 52.6, 50.0, 20.7, 31.7, 54.2, 30.9, 36.2, 26.2, 25.0, 35.6, 23.7, 54.2, 34.4, 27.9, 36.1, 32.8, 44.1, 34.5, 45.9, 37.3, 56.7, 30.0, 38.3, 26.2, 44.3, 50.0, 57.4, 44.1, 21.3, 35.6], "carreras": [{"inscriptos": 595, "Promocionó": 220, "Regular": 59, "Insuficiente": 25, "Abandonó": 69, "Ausente": 222, "p_Promocionó": 37.0, "p_Regular": 9.9, "p_Insuficiente": 4.2, "p_Abandonó": 11.6, "p_Ausente": 37.3, "evaluados": 304, "p_evaluados": 51.1, "aprobados": 279, "p_aprob_insc": 46.9, "p_aprob_eval": 91.8, "p_promo_eval": 72.4, "nota_prom": 7.16, "nota_med": 7.0, "comisiones": 10, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 483, "Promocionó": 101, "Regular": 82, "Insuficiente": 27, "Abandonó": 50, "Ausente": 223, "p_Promocionó": 20.9, "p_Regular": 17.0, "p_Insuficiente": 5.6, "p_Abandonó": 10.4, "p_Ausente": 46.2, "evaluados": 210, "p_evaluados": 43.5, "aprobados": 183, "p_aprob_insc": 37.9, "p_aprob_eval": 87.1, "p_promo_eval": 48.1, "nota_prom": 6.84, "nota_med": 7.0, "comisiones": 8, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 242, "Promocionó": 74, "Regular": 21, "Insuficiente": 12, "Abandonó": 0, "Ausente": 135, "p_Promocionó": 30.6, "p_Regular": 8.7, "p_Insuficiente": 5.0, "p_Abandonó": 0.0, "p_Ausente": 55.8, "evaluados": 107, "p_evaluados": 44.2, "aprobados": 95, "p_aprob_insc": 39.3, "p_aprob_eval": 88.8, "p_promo_eval": 69.2, "nota_prom": 7.04, "nota_med": 7, "comisiones": 4, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 361, "Promocionó": 115, "Regular": 37, "Insuficiente": 9, "Abandonó": 50, "Ausente": 150, "p_Promocionó": 31.9, "p_Regular": 10.2, "p_Insuficiente": 2.5, "p_Abandonó": 13.9, "p_Ausente": 41.6, "evaluados": 161, "p_evaluados": 44.6, "aprobados": 152, "p_aprob_insc": 42.1, "p_aprob_eval": 94.4, "p_promo_eval": 71.4, "nota_prom": 7.14, "nota_med": 7, "comisiones": 6, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 478, "Promocionó": 118, "Regular": 69, "Insuficiente": 28, "Abandonó": 70, "Ausente": 193, "p_Promocionó": 24.7, "p_Regular": 14.4, "p_Insuficiente": 5.9, "p_Abandonó": 14.6, "p_Ausente": 40.4, "evaluados": 215, "p_evaluados": 45.0, "aprobados": 187, "p_aprob_insc": 39.1, "p_aprob_eval": 87.0, "p_promo_eval": 54.9, "nota_prom": 6.48, "nota_med": 7, "comisiones": 8, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 527, "Promocionó": 172, "Regular": 62, "Insuficiente": 23, "Abandonó": 59, "Ausente": 211, "p_Promocionó": 32.6, "p_Regular": 11.8, "p_Insuficiente": 4.4, "p_Abandonó": 11.2, "p_Ausente": 40.0, "evaluados": 257, "p_evaluados": 48.8, "aprobados": 234, "p_aprob_insc": 44.4, "p_aprob_eval": 91.1, "p_promo_eval": 66.9, "nota_prom": 7.06, "nota_med": 7, "comisiones": 9, "sigla": "HyS", "grupo": "Seguridad e Higiene"}, {"inscriptos": 416, "Promocionó": 105, "Regular": 44, "Insuficiente": 22, "Abandonó": 41, "Ausente": 204, "p_Promocionó": 25.2, "p_Regular": 10.6, "p_Insuficiente": 5.3, "p_Abandonó": 9.9, "p_Ausente": 49.0, "evaluados": 171, "p_evaluados": 41.1, "aprobados": 149, "p_aprob_insc": 35.8, "p_aprob_eval": 87.1, "p_promo_eval": 61.4, "nota_prom": 6.54, "nota_med": 7, "comisiones": 7, "sigla": "MIX", "grupo": "Comisiones mixtas", "combinaciones": ["GA-HyS", "GA-Tur", "HyS-Com", "HyS-DS", "HyS-Log", "Log-DS"]}], "comisiones_mixtas": 7, "carreras_incl": [{"inscriptos": 656, "Promocionó": 233, "Regular": 62, "Insuficiente": 25, "Abandonó": 77, "Ausente": 259, "p_Promocionó": 35.5, "p_Regular": 9.5, "p_Insuficiente": 3.8, "p_Abandonó": 11.7, "p_Ausente": 39.5, "evaluados": 320, "p_evaluados": 48.8, "aprobados": 295, "p_aprob_insc": 45.0, "p_aprob_eval": 92.2, "p_promo_eval": 72.8, "nota_prom": 7.16, "nota_med": 7.0, "comisiones": 11, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 603, "Promocionó": 148, "Regular": 102, "Insuficiente": 33, "Abandonó": 64, "Ausente": 256, "p_Promocionó": 24.5, "p_Regular": 16.9, "p_Insuficiente": 5.5, "p_Abandonó": 10.6, "p_Ausente": 42.5, "evaluados": 283, "p_evaluados": 46.9, "aprobados": 250, "p_aprob_insc": 41.5, "p_aprob_eval": 88.3, "p_promo_eval": 52.3, "nota_prom": 6.87, "nota_med": 7, "comisiones": 10, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 359, "Promocionó": 96, "Regular": 30, "Insuficiente": 25, "Abandonó": 19, "Ausente": 189, "p_Promocionó": 26.7, "p_Regular": 8.4, "p_Insuficiente": 7.0, "p_Abandonó": 5.3, "p_Ausente": 52.6, "evaluados": 151, "p_evaluados": 42.1, "aprobados": 126, "p_aprob_insc": 35.1, "p_aprob_eval": 83.4, "p_promo_eval": 63.6, "nota_prom": 6.64, "nota_med": 7, "comisiones": 6, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 422, "Promocionó": 132, "Regular": 46, "Insuficiente": 15, "Abandonó": 59, "Ausente": 170, "p_Promocionó": 31.3, "p_Regular": 10.9, "p_Insuficiente": 3.6, "p_Abandonó": 14.0, "p_Ausente": 40.3, "evaluados": 193, "p_evaluados": 45.7, "aprobados": 178, "p_aprob_insc": 42.2, "p_aprob_eval": 92.2, "p_promo_eval": 68.4, "nota_prom": 7, "nota_med": 7, "comisiones": 7, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 657, "Promocionó": 152, "Regular": 87, "Insuficiente": 44, "Abandonó": 81, "Ausente": 293, "p_Promocionó": 23.1, "p_Regular": 13.2, "p_Insuficiente": 6.7, "p_Abandonó": 12.3, "p_Ausente": 44.6, "evaluados": 283, "p_evaluados": 43.1, "aprobados": 239, "p_aprob_insc": 36.4, "p_aprob_eval": 84.5, "p_promo_eval": 53.7, "nota_prom": 6.32, "nota_med": 7, "comisiones": 11, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 821, "Promocionó": 249, "Regular": 91, "Insuficiente": 26, "Abandonó": 80, "Ausente": 375, "p_Promocionó": 30.3, "p_Regular": 11.1, "p_Insuficiente": 3.2, "p_Abandonó": 9.7, "p_Ausente": 45.7, "evaluados": 366, "p_evaluados": 44.6, "aprobados": 340, "p_aprob_insc": 41.4, "p_aprob_eval": 92.9, "p_promo_eval": 68.0, "nota_prom": 7.06, "nota_med": 7.0, "comisiones": 14, "sigla": "HyS", "grupo": "Seguridad e Higiene"}], "turnos": [{"grupo": "Mañana", "inscriptos": 1257, "Promocionó": 430, "Regular": 202, "Insuficiente": 59, "Abandonó": 178, "Ausente": 388, "p_Promocionó": 34.2, "p_Regular": 16.1, "p_Insuficiente": 4.7, "p_Abandonó": 14.2, "p_Ausente": 30.9, "evaluados": 691, "p_evaluados": 55.0, "aprobados": 632, "p_aprob_insc": 50.3, "p_aprob_eval": 91.5, "p_promo_eval": 62.2, "nota_prom": 7.11, "nota_med": 7, "comisiones": 21}, {"grupo": "Tarde", "inscriptos": 656, "Promocionó": 186, "Regular": 79, "Insuficiente": 44, "Abandonó": 66, "Ausente": 281, "p_Promocionó": 28.4, "p_Regular": 12.0, "p_Insuficiente": 6.7, "p_Abandonó": 10.1, "p_Ausente": 42.8, "evaluados": 309, "p_evaluados": 47.1, "aprobados": 265, "p_aprob_insc": 40.4, "p_aprob_eval": 85.8, "p_promo_eval": 60.2, "nota_prom": 6.54, "nota_med": 7, "comisiones": 11}, {"grupo": "Noche", "inscriptos": 1189, "Promocionó": 289, "Regular": 93, "Insuficiente": 43, "Abandonó": 95, "Ausente": 669, "p_Promocionó": 24.3, "p_Regular": 7.8, "p_Insuficiente": 3.6, "p_Abandonó": 8.0, "p_Ausente": 56.3, "evaluados": 425, "p_evaluados": 35.7, "aprobados": 382, "p_aprob_insc": 32.1, "p_aprob_eval": 89.9, "p_promo_eval": 68.0, "nota_prom": 6.84, "nota_med": 7, "comisiones": 20}], "sin_turno": 0}, {"inscriptos": 732, "Promocionó": 129, "Regular": 101, "Insuficiente": 24, "Abandonó": 175, "Ausente": 303, "p_Promocionó": 17.6, "p_Regular": 13.8, "p_Insuficiente": 3.3, "p_Abandonó": 23.9, "p_Ausente": 41.4, "evaluados": 254, "p_evaluados": 34.7, "aprobados": 230, "p_aprob_insc": 31.4, "p_aprob_eval": 90.6, "p_promo_eval": 50.8, "nota_prom": 6.78, "nota_med": 7.0, "comisiones": 33, "id": "SC2024", "tipo": "SC", "anio": 2024, "notas": [{"nota": 1, "n": 0}, {"nota": 2, "n": 24}, {"nota": 3, "n": 0}, {"nota": 4, "n": 8}, {"nota": 5, "n": 21}, {"nota": 6, "n": 42}, {"nota": 7, "n": 60}, {"nota": 8, "n": 45}, {"nota": 9, "n": 34}, {"nota": 10, "n": 20}], "comisiones_dist": [17.5, 21.9, 44.4, 16.7, 42.3, 37.9, 46.7, 29.4, 29.4, 28.6, 29.6, 36.4, 55.6, 37.0, 34.8, 40.0, 34.8, 33.3, 15.4, 38.5, 32.0, 40.0, 13.6, 46.7, 10.5, 22.2, 27.3, 53.3, 32.5, 28.6, 28.6, 14.3, 37.5], "carreras": [{"inscriptos": 132, "Promocionó": 21, "Regular": 17, "Insuficiente": 5, "Abandonó": 53, "Ausente": 36, "p_Promocionó": 15.9, "p_Regular": 12.9, "p_Insuficiente": 3.8, "p_Abandonó": 40.2, "p_Ausente": 27.3, "evaluados": 43, "p_evaluados": 32.6, "aprobados": 38, "p_aprob_insc": 28.8, "p_aprob_eval": 88.4, "p_promo_eval": 48.8, "nota_prom": 6.35, "nota_med": 6, "comisiones": 4, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 130, "Promocionó": 15, "Regular": 31, "Insuficiente": 3, "Abandonó": 27, "Ausente": 54, "p_Promocionó": 11.5, "p_Regular": 23.8, "p_Insuficiente": 2.3, "p_Abandonó": 20.8, "p_Ausente": 41.5, "evaluados": 49, "p_evaluados": 37.7, "aprobados": 46, "p_aprob_insc": 35.4, "p_aprob_eval": 93.9, "p_promo_eval": 30.6, "nota_prom": 6.63, "nota_med": 7, "comisiones": 6, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 74, "Promocionó": 12, "Regular": 7, "Insuficiente": 0, "Abandonó": 25, "Ausente": 30, "p_Promocionó": 16.2, "p_Regular": 9.5, "p_Insuficiente": 0.0, "p_Abandonó": 33.8, "p_Ausente": 40.5, "evaluados": 19, "p_evaluados": 25.7, "aprobados": 19, "p_aprob_insc": 25.7, "p_aprob_eval": 100.0, "p_promo_eval": 63.2, "nota_prom": 7.74, "nota_med": 7, "comisiones": 4, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 80, "Promocionó": 13, "Regular": 11, "Insuficiente": 1, "Abandonó": 12, "Ausente": 43, "p_Promocionó": 16.2, "p_Regular": 13.8, "p_Insuficiente": 1.2, "p_Abandonó": 15.0, "p_Ausente": 53.8, "evaluados": 25, "p_evaluados": 31.2, "aprobados": 24, "p_aprob_insc": 30.0, "p_aprob_eval": 96.0, "p_promo_eval": 52.0, "nota_prom": 7.2, "nota_med": 8, "comisiones": 3, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 160, "Promocionó": 44, "Regular": 9, "Insuficiente": 10, "Abandonó": 26, "Ausente": 71, "p_Promocionó": 27.5, "p_Regular": 5.6, "p_Insuficiente": 6.2, "p_Abandonó": 16.2, "p_Ausente": 44.4, "evaluados": 63, "p_evaluados": 39.4, "aprobados": 53, "p_aprob_insc": 33.1, "p_aprob_eval": 84.1, "p_promo_eval": 69.8, "nota_prom": 6.94, "nota_med": 7, "comisiones": 8, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 126, "Promocionó": 20, "Regular": 20, "Insuficiente": 3, "Abandonó": 24, "Ausente": 59, "p_Promocionó": 15.9, "p_Regular": 15.9, "p_Insuficiente": 2.4, "p_Abandonó": 19.0, "p_Ausente": 46.8, "evaluados": 43, "p_evaluados": 34.1, "aprobados": 40, "p_aprob_insc": 31.7, "p_aprob_eval": 93.0, "p_promo_eval": 46.5, "nota_prom": 6.88, "nota_med": 7, "comisiones": 7, "sigla": "HyS", "grupo": "Seguridad e Higiene"}, {"inscriptos": 30, "Promocionó": 4, "Regular": 6, "Insuficiente": 2, "Abandonó": 8, "Ausente": 10, "p_Promocionó": 13.3, "p_Regular": 20.0, "p_Insuficiente": 6.7, "p_Abandonó": 26.7, "p_Ausente": 33.3, "evaluados": 12, "p_evaluados": 40.0, "aprobados": 10, "p_aprob_insc": 33.3, "p_aprob_eval": 83.3, "p_promo_eval": 33.3, "nota_prom": 5.42, "nota_med": 6.0, "comisiones": 1, "sigla": "SD", "grupo": "Sin dato de carrera"}], "comisiones_mixtas": 0, "turnos": [{"grupo": "Mañana", "inscriptos": 309, "Promocionó": 58, "Regular": 38, "Insuficiente": 14, "Abandonó": 68, "Ausente": 131, "p_Promocionó": 18.8, "p_Regular": 12.3, "p_Insuficiente": 4.5, "p_Abandonó": 22.0, "p_Ausente": 42.4, "evaluados": 110, "p_evaluados": 35.6, "aprobados": 96, "p_aprob_insc": 31.1, "p_aprob_eval": 87.3, "p_promo_eval": 52.7, "nota_prom": 6.78, "nota_med": 7.0, "comisiones": 13}, {"grupo": "Tarde", "inscriptos": 119, "Promocionó": 23, "Regular": 18, "Insuficiente": 2, "Abandonó": 29, "Ausente": 47, "p_Promocionó": 19.3, "p_Regular": 15.1, "p_Insuficiente": 1.7, "p_Abandonó": 24.4, "p_Ausente": 39.5, "evaluados": 43, "p_evaluados": 36.1, "aprobados": 41, "p_aprob_insc": 34.5, "p_aprob_eval": 95.3, "p_promo_eval": 53.5, "nota_prom": 7.26, "nota_med": 8, "comisiones": 6}, {"grupo": "Noche", "inscriptos": 274, "Promocionó": 44, "Regular": 39, "Insuficiente": 6, "Abandonó": 70, "Ausente": 115, "p_Promocionó": 16.1, "p_Regular": 14.2, "p_Insuficiente": 2.2, "p_Abandonó": 25.5, "p_Ausente": 42.0, "evaluados": 89, "p_evaluados": 32.5, "aprobados": 83, "p_aprob_insc": 30.3, "p_aprob_eval": 93.3, "p_promo_eval": 49.4, "nota_prom": 6.74, "nota_med": 7, "comisiones": 13}], "sin_turno": 30}, {"inscriptos": 3445, "Promocionó": 1000, "Regular": 471, "Insuficiente": 216, "Abandonó": 711, "Ausente": 1047, "p_Promocionó": 29.0, "p_Regular": 13.7, "p_Insuficiente": 6.3, "p_Abandonó": 20.6, "p_Ausente": 30.4, "evaluados": 1687, "p_evaluados": 49.0, "aprobados": 1471, "p_aprob_insc": 42.7, "p_aprob_eval": 87.2, "p_promo_eval": 59.3, "nota_prom": 6.58, "nota_med": 7, "comisiones": 55, "id": "PS2025", "tipo": "PS", "anio": 2025, "notas": [{"nota": 1, "n": 3}, {"nota": 2, "n": 213}, {"nota": 3, "n": 0}, {"nota": 4, "n": 87}, {"nota": 5, "n": 175}, {"nota": 6, "n": 209}, {"nota": 7, "n": 324}, {"nota": 8, "n": 277}, {"nota": 9, "n": 274}, {"nota": 10, "n": 125}], "comisiones_dist": [62.5, 67.2, 56.2, 45.8, 36.7, 41.9, 40.0, 33.3, 44.6, 36.5, 66.2, 60.0, 67.7, 50.0, 41.0, 66.7, 39.1, 55.6, 34.4, 35.4, 17.5, 35.5, 53.2, 29.7, 41.9, 39.0, 27.4, 20.0, 51.6, 41.5, 46.2, 52.3, 38.5, 33.8, 40.6, 33.8, 65.6, 47.7, 35.4, 45.3, 17.2, 40.3, 28.3, 40.7, 22.8, 31.0, 22.4, 39.7, 46.2, 61.5, 45.3, 51.6, 35.5, 37.1, 40.0], "carreras": [{"inscriptos": 624, "Promocionó": 200, "Regular": 91, "Insuficiente": 32, "Abandonó": 125, "Ausente": 176, "p_Promocionó": 32.1, "p_Regular": 14.6, "p_Insuficiente": 5.1, "p_Abandonó": 20.0, "p_Ausente": 28.2, "evaluados": 323, "p_evaluados": 51.8, "aprobados": 291, "p_aprob_insc": 46.6, "p_aprob_eval": 90.1, "p_promo_eval": 61.9, "nota_prom": 6.69, "nota_med": 7, "comisiones": 10, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 702, "Promocionó": 253, "Regular": 88, "Insuficiente": 27, "Abandonó": 109, "Ausente": 225, "p_Promocionó": 36.0, "p_Regular": 12.5, "p_Insuficiente": 3.8, "p_Abandonó": 15.5, "p_Ausente": 32.1, "evaluados": 368, "p_evaluados": 52.4, "aprobados": 341, "p_aprob_insc": 48.6, "p_aprob_eval": 92.7, "p_promo_eval": 68.8, "nota_prom": 7.2, "nota_med": 8.0, "comisiones": 11, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 436, "Promocionó": 105, "Regular": 48, "Insuficiente": 33, "Abandonó": 99, "Ausente": 151, "p_Promocionó": 24.1, "p_Regular": 11.0, "p_Insuficiente": 7.6, "p_Abandonó": 22.7, "p_Ausente": 34.6, "evaluados": 186, "p_evaluados": 42.7, "aprobados": 153, "p_aprob_insc": 35.1, "p_aprob_eval": 82.3, "p_promo_eval": 56.5, "nota_prom": 6.35, "nota_med": 7.0, "comisiones": 7, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 440, "Promocionó": 147, "Regular": 53, "Insuficiente": 36, "Abandonó": 110, "Ausente": 94, "p_Promocionó": 33.4, "p_Regular": 12.0, "p_Insuficiente": 8.2, "p_Abandonó": 25.0, "p_Ausente": 21.4, "evaluados": 236, "p_evaluados": 53.6, "aprobados": 200, "p_aprob_insc": 45.5, "p_aprob_eval": 84.7, "p_promo_eval": 62.3, "nota_prom": 6.55, "nota_med": 7.0, "comisiones": 7, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 518, "Promocionó": 145, "Regular": 74, "Insuficiente": 33, "Abandonó": 116, "Ausente": 150, "p_Promocionó": 28.0, "p_Regular": 14.3, "p_Insuficiente": 6.4, "p_Abandonó": 22.4, "p_Ausente": 29.0, "evaluados": 252, "p_evaluados": 48.6, "aprobados": 219, "p_aprob_insc": 42.3, "p_aprob_eval": 86.9, "p_promo_eval": 57.5, "nota_prom": 6.49, "nota_med": 7.0, "comisiones": 8, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 725, "Promocionó": 150, "Regular": 117, "Insuficiente": 55, "Abandonó": 152, "Ausente": 251, "p_Promocionó": 20.7, "p_Regular": 16.1, "p_Insuficiente": 7.6, "p_Abandonó": 21.0, "p_Ausente": 34.6, "evaluados": 322, "p_evaluados": 44.4, "aprobados": 267, "p_aprob_insc": 36.8, "p_aprob_eval": 82.9, "p_promo_eval": 46.6, "nota_prom": 6.01, "nota_med": 6.0, "comisiones": 12, "sigla": "HyS", "grupo": "Seguridad e Higiene"}], "comisiones_mixtas": 0, "turnos": [{"grupo": "Mañana", "inscriptos": 1340, "Promocionó": 450, "Regular": 245, "Insuficiente": 98, "Abandonó": 205, "Ausente": 342, "p_Promocionó": 33.6, "p_Regular": 18.3, "p_Insuficiente": 7.3, "p_Abandonó": 15.3, "p_Ausente": 25.5, "evaluados": 793, "p_evaluados": 59.2, "aprobados": 695, "p_aprob_insc": 51.9, "p_aprob_eval": 87.6, "p_promo_eval": 56.7, "nota_prom": 6.59, "nota_med": 7, "comisiones": 21}, {"grupo": "Tarde", "inscriptos": 754, "Promocionó": 219, "Regular": 91, "Insuficiente": 53, "Abandonó": 177, "Ausente": 214, "p_Promocionó": 29.0, "p_Regular": 12.1, "p_Insuficiente": 7.0, "p_Abandonó": 23.5, "p_Ausente": 28.4, "evaluados": 363, "p_evaluados": 48.1, "aprobados": 310, "p_aprob_insc": 41.1, "p_aprob_eval": 85.4, "p_promo_eval": 60.3, "nota_prom": 6.48, "nota_med": 7, "comisiones": 12}, {"grupo": "Noche", "inscriptos": 1351, "Promocionó": 331, "Regular": 135, "Insuficiente": 65, "Abandonó": 329, "Ausente": 491, "p_Promocionó": 24.5, "p_Regular": 10.0, "p_Insuficiente": 4.8, "p_Abandonó": 24.4, "p_Ausente": 36.3, "evaluados": 531, "p_evaluados": 39.3, "aprobados": 466, "p_aprob_insc": 34.5, "p_aprob_eval": 87.8, "p_promo_eval": 62.3, "nota_prom": 6.65, "nota_med": 7, "comisiones": 22}], "sin_turno": 0}, {"inscriptos": 771, "Promocionó": 161, "Regular": 75, "Insuficiente": 58, "Abandonó": 172, "Ausente": 305, "p_Promocionó": 20.9, "p_Regular": 9.7, "p_Insuficiente": 7.5, "p_Abandonó": 22.3, "p_Ausente": 39.6, "evaluados": 294, "p_evaluados": 38.1, "aprobados": 236, "p_aprob_insc": 30.6, "p_aprob_eval": 80.3, "p_promo_eval": 54.8, "nota_prom": 6.09, "nota_med": 7.0, "comisiones": 35, "id": "SC2025", "tipo": "SC", "anio": 2025, "notas": [{"nota": 1, "n": 0}, {"nota": 2, "n": 58}, {"nota": 3, "n": 0}, {"nota": 4, "n": 26}, {"nota": 5, "n": 27}, {"nota": 6, "n": 22}, {"nota": 7, "n": 67}, {"nota": 8, "n": 36}, {"nota": 9, "n": 34}, {"nota": 10, "n": 24}], "comisiones_dist": [31.8, 35.5, 12.9, 32.1, 14.3, 48.6, 13.9, 28.6, 15.4, 57.1, 10.0, 25.9, 22.2, 26.3, 30.8, 40.0, 45.8, 60.9, 41.7, 77.8, 22.2, 42.3, 37.9, 35.7, 31.2, 20.5, 41.7, 14.3, 51.5, 22.2, 16.7, 23.3, 13.0, 22.2, 35.5], "carreras": [{"inscriptos": 157, "Promocionó": 33, "Regular": 15, "Insuficiente": 8, "Abandonó": 41, "Ausente": 60, "p_Promocionó": 21.0, "p_Regular": 9.6, "p_Insuficiente": 5.1, "p_Abandonó": 26.1, "p_Ausente": 38.2, "evaluados": 56, "p_evaluados": 35.7, "aprobados": 48, "p_aprob_insc": 30.6, "p_aprob_eval": 85.7, "p_promo_eval": 58.9, "nota_prom": 6.39, "nota_med": 7.0, "comisiones": 7, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 122, "Promocionó": 22, "Regular": 12, "Insuficiente": 5, "Abandonó": 25, "Ausente": 58, "p_Promocionó": 18.0, "p_Regular": 9.8, "p_Insuficiente": 4.1, "p_Abandonó": 20.5, "p_Ausente": 47.5, "evaluados": 39, "p_evaluados": 32.0, "aprobados": 34, "p_aprob_insc": 27.9, "p_aprob_eval": 87.2, "p_promo_eval": 56.4, "nota_prom": 6.44, "nota_med": 7, "comisiones": 6, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 92, "Promocionó": 17, "Regular": 6, "Insuficiente": 7, "Abandonó": 25, "Ausente": 37, "p_Promocionó": 18.5, "p_Regular": 6.5, "p_Insuficiente": 7.6, "p_Abandonó": 27.2, "p_Ausente": 40.2, "evaluados": 30, "p_evaluados": 32.6, "aprobados": 23, "p_aprob_insc": 25.0, "p_aprob_eval": 76.7, "p_promo_eval": 56.7, "nota_prom": 5.97, "nota_med": 7.0, "comisiones": 4, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 121, "Promocionó": 35, "Regular": 16, "Insuficiente": 18, "Abandonó": 22, "Ausente": 30, "p_Promocionó": 28.9, "p_Regular": 13.2, "p_Insuficiente": 14.9, "p_Abandonó": 18.2, "p_Ausente": 24.8, "evaluados": 69, "p_evaluados": 57.0, "aprobados": 51, "p_aprob_insc": 42.1, "p_aprob_eval": 73.9, "p_promo_eval": 50.7, "nota_prom": 5.78, "nota_med": 7, "comisiones": 4, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 128, "Promocionó": 32, "Regular": 14, "Insuficiente": 9, "Abandonó": 26, "Ausente": 47, "p_Promocionó": 25.0, "p_Regular": 10.9, "p_Insuficiente": 7.0, "p_Abandonó": 20.3, "p_Ausente": 36.7, "evaluados": 55, "p_evaluados": 43.0, "aprobados": 46, "p_aprob_insc": 35.9, "p_aprob_eval": 83.6, "p_promo_eval": 58.2, "nota_prom": 6.35, "nota_med": 7, "comisiones": 6, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 151, "Promocionó": 22, "Regular": 12, "Insuficiente": 11, "Abandonó": 33, "Ausente": 73, "p_Promocionó": 14.6, "p_Regular": 7.9, "p_Insuficiente": 7.3, "p_Abandonó": 21.9, "p_Ausente": 48.3, "evaluados": 45, "p_evaluados": 29.8, "aprobados": 34, "p_aprob_insc": 22.5, "p_aprob_eval": 75.6, "p_promo_eval": 48.9, "nota_prom": 5.64, "nota_med": 6, "comisiones": 8, "sigla": "HyS", "grupo": "Seguridad e Higiene"}], "comisiones_mixtas": 0, "turnos": [{"grupo": "Mañana", "inscriptos": 341, "Promocionó": 55, "Regular": 34, "Insuficiente": 31, "Abandonó": 73, "Ausente": 148, "p_Promocionó": 16.1, "p_Regular": 10.0, "p_Insuficiente": 9.1, "p_Abandonó": 21.4, "p_Ausente": 43.4, "evaluados": 120, "p_evaluados": 35.2, "aprobados": 89, "p_aprob_insc": 26.1, "p_aprob_eval": 74.2, "p_promo_eval": 45.8, "nota_prom": 5.84, "nota_med": 6.0, "comisiones": 13}, {"grupo": "Tarde", "inscriptos": 123, "Promocionó": 38, "Regular": 14, "Insuficiente": 12, "Abandonó": 27, "Ausente": 32, "p_Promocionó": 30.9, "p_Regular": 11.4, "p_Insuficiente": 9.8, "p_Abandonó": 22.0, "p_Ausente": 26.0, "evaluados": 64, "p_evaluados": 52.0, "aprobados": 52, "p_aprob_insc": 42.3, "p_aprob_eval": 81.2, "p_promo_eval": 59.4, "nota_prom": 6.17, "nota_med": 7.0, "comisiones": 8}, {"grupo": "Noche", "inscriptos": 307, "Promocionó": 68, "Regular": 27, "Insuficiente": 15, "Abandonó": 72, "Ausente": 125, "p_Promocionó": 22.1, "p_Regular": 8.8, "p_Insuficiente": 4.9, "p_Abandonó": 23.5, "p_Ausente": 40.7, "evaluados": 110, "p_evaluados": 35.8, "aprobados": 95, "p_aprob_insc": 30.9, "p_aprob_eval": 86.4, "p_promo_eval": 61.8, "nota_prom": 6.31, "nota_med": 7.0, "comisiones": 14}], "sin_turno": 0}, {"inscriptos": 3642, "Promocionó": 1064, "Regular": 518, "Insuficiente": 207, "Abandonó": 773, "Ausente": 1080, "p_Promocionó": 29.2, "p_Regular": 14.2, "p_Insuficiente": 5.7, "p_Abandonó": 21.2, "p_Ausente": 29.7, "evaluados": 1789, "p_evaluados": 49.1, "aprobados": 1582, "p_aprob_insc": 43.4, "p_aprob_eval": 88.4, "p_promo_eval": 59.5, "nota_prom": 6.65, "nota_med": 7, "comisiones": 60, "id": "PS2026", "tipo": "PS", "anio": 2026, "notas": [{"nota": 1, "n": 0}, {"nota": 2, "n": 207}, {"nota": 3, "n": 0}, {"nota": 4, "n": 78}, {"nota": 5, "n": 189}, {"nota": 6, "n": 220}, {"nota": 7, "n": 366}, {"nota": 8, "n": 340}, {"nota": 9, "n": 266}, {"nota": 10, "n": 123}], "comisiones_dist": [67.2, 54.8, 75.0, 42.2, 67.2, 55.7, 40.3, 27.6, 53.3, 29.5, 37.1, 32.3, 34.4, 62.5, 64.5, 56.1, 49.2, 48.4, 46.0, 42.9, 28.6, 35.6, 42.9, 32.3, 42.6, 39.7, 43.8, 44.6, 46.7, 30.4, 56.5, 39.7, 35.9, 25.8, 25.0, 46.9, 38.1, 16.9, 27.7, 35.4, 41.4, 41.5, 46.0, 51.6, 43.9, 45.5, 26.0, 27.3, 46.6, 28.8, 34.4, 38.7, 39.3, 67.7, 58.5, 47.7, 48.4, 45.0, 47.6, 38.1], "carreras": [{"inscriptos": 744, "Promocionó": 245, "Regular": 118, "Insuficiente": 36, "Abandonó": 157, "Ausente": 188, "p_Promocionó": 32.9, "p_Regular": 15.9, "p_Insuficiente": 4.8, "p_Abandonó": 21.1, "p_Ausente": 25.3, "evaluados": 399, "p_evaluados": 53.6, "aprobados": 363, "p_aprob_insc": 48.8, "p_aprob_eval": 91.0, "p_promo_eval": 61.4, "nota_prom": 6.67, "nota_med": 7, "comisiones": 12, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 808, "Promocionó": 233, "Regular": 132, "Insuficiente": 45, "Abandonó": 137, "Ausente": 261, "p_Promocionó": 28.8, "p_Regular": 16.3, "p_Insuficiente": 5.6, "p_Abandonó": 17.0, "p_Ausente": 32.3, "evaluados": 410, "p_evaluados": 50.7, "aprobados": 365, "p_aprob_insc": 45.2, "p_aprob_eval": 89.0, "p_promo_eval": 56.8, "nota_prom": 6.89, "nota_med": 7.0, "comisiones": 13, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 598, "Promocionó": 163, "Regular": 69, "Insuficiente": 17, "Abandonó": 160, "Ausente": 189, "p_Promocionó": 27.3, "p_Regular": 11.5, "p_Insuficiente": 2.8, "p_Abandonó": 26.8, "p_Ausente": 31.6, "evaluados": 249, "p_evaluados": 41.6, "aprobados": 232, "p_aprob_insc": 38.8, "p_aprob_eval": 93.2, "p_promo_eval": 65.5, "nota_prom": 6.81, "nota_med": 7, "comisiones": 10, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 443, "Promocionó": 169, "Regular": 55, "Insuficiente": 18, "Abandonó": 80, "Ausente": 121, "p_Promocionó": 38.1, "p_Regular": 12.4, "p_Insuficiente": 4.1, "p_Abandonó": 18.1, "p_Ausente": 27.3, "evaluados": 242, "p_evaluados": 54.6, "aprobados": 224, "p_aprob_insc": 50.6, "p_aprob_eval": 92.6, "p_promo_eval": 69.8, "nota_prom": 7.18, "nota_med": 8.0, "comisiones": 7, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 339, "Promocionó": 71, "Regular": 47, "Insuficiente": 40, "Abandonó": 80, "Ausente": 101, "p_Promocionó": 20.9, "p_Regular": 13.9, "p_Insuficiente": 11.8, "p_Abandonó": 23.6, "p_Ausente": 29.8, "evaluados": 158, "p_evaluados": 46.6, "aprobados": 118, "p_aprob_insc": 34.8, "p_aprob_eval": 74.7, "p_promo_eval": 44.9, "nota_prom": 5.68, "nota_med": 6.0, "comisiones": 6, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 710, "Promocionó": 183, "Regular": 97, "Insuficiente": 51, "Abandonó": 159, "Ausente": 220, "p_Promocionó": 25.8, "p_Regular": 13.7, "p_Insuficiente": 7.2, "p_Abandonó": 22.4, "p_Ausente": 31.0, "evaluados": 331, "p_evaluados": 46.6, "aprobados": 280, "p_aprob_insc": 39.4, "p_aprob_eval": 84.6, "p_promo_eval": 55.3, "nota_prom": 6.29, "nota_med": 7, "comisiones": 12, "sigla": "HyS", "grupo": "Seguridad e Higiene"}], "comisiones_mixtas": 0, "turnos": [{"grupo": "Mañana", "inscriptos": 1343, "Promocionó": 466, "Regular": 237, "Insuficiente": 106, "Abandonó": 195, "Ausente": 339, "p_Promocionó": 34.7, "p_Regular": 17.6, "p_Insuficiente": 7.9, "p_Abandonó": 14.5, "p_Ausente": 25.2, "evaluados": 809, "p_evaluados": 60.2, "aprobados": 703, "p_aprob_insc": 52.3, "p_aprob_eval": 86.9, "p_promo_eval": 57.6, "nota_prom": 6.67, "nota_med": 7, "comisiones": 21}, {"grupo": "Tarde", "inscriptos": 968, "Promocionó": 233, "Regular": 139, "Insuficiente": 67, "Abandonó": 221, "Ausente": 308, "p_Promocionó": 24.1, "p_Regular": 14.4, "p_Insuficiente": 6.9, "p_Abandonó": 22.8, "p_Ausente": 31.8, "evaluados": 439, "p_evaluados": 45.4, "aprobados": 372, "p_aprob_insc": 38.4, "p_aprob_eval": 84.7, "p_promo_eval": 53.1, "nota_prom": 6.3, "nota_med": 7, "comisiones": 17}, {"grupo": "Noche", "inscriptos": 1331, "Promocionó": 365, "Regular": 142, "Insuficiente": 34, "Abandonó": 357, "Ausente": 433, "p_Promocionó": 27.4, "p_Regular": 10.7, "p_Insuficiente": 2.6, "p_Abandonó": 26.8, "p_Ausente": 32.5, "evaluados": 541, "p_evaluados": 40.6, "aprobados": 507, "p_aprob_insc": 38.1, "p_aprob_eval": 93.7, "p_promo_eval": 67.5, "nota_prom": 6.91, "nota_med": 7, "comisiones": 22}], "sin_turno": 0}, {"inscriptos": 764, "Promocionó": 127, "Regular": 56, "Insuficiente": 32, "Abandonó": 215, "Ausente": 334, "p_Promocionó": 16.6, "p_Regular": 7.3, "p_Insuficiente": 4.2, "p_Abandonó": 28.1, "p_Ausente": 43.7, "evaluados": 215, "p_evaluados": 28.1, "aprobados": 183, "p_aprob_insc": 24.0, "p_aprob_eval": 85.1, "p_promo_eval": 59.1, "nota_prom": 6.54, "nota_med": 7, "comisiones": 23, "id": "SC2026", "tipo": "SC", "anio": 2026, "notas": [{"nota": 1, "n": 1}, {"nota": 2, "n": 31}, {"nota": 3, "n": 0}, {"nota": 4, "n": 8}, {"nota": 5, "n": 24}, {"nota": 6, "n": 19}, {"nota": 7, "n": 42}, {"nota": 8, "n": 37}, {"nota": 9, "n": 42}, {"nota": 10, "n": 11}], "comisiones_dist": [11.4, 17.8, 39.5, 18.6, 23.3, 27.5, 20.8, 37.5, 16.3, 29.6, 23.1, 33.3, 23.1, 33.3, 30.0, 29.2, 16.7, 10.0, 24.3, 25.0, 24.0, 30.8, 13.2], "carreras": [{"inscriptos": 764, "Promocionó": 127, "Regular": 56, "Insuficiente": 32, "Abandonó": 215, "Ausente": 334, "p_Promocionó": 16.6, "p_Regular": 7.3, "p_Insuficiente": 4.2, "p_Abandonó": 28.1, "p_Ausente": 43.7, "evaluados": 215, "p_evaluados": 28.1, "aprobados": 183, "p_aprob_insc": 24.0, "p_aprob_eval": 85.1, "p_promo_eval": 59.1, "nota_prom": 6.54, "nota_med": 7, "comisiones": 23, "sigla": "MIX", "grupo": "Comisiones mixtas", "combinaciones": ["Com-DS", "Com-GA", "Com-Log", "Com-Tur", "DS-Log", "DS-Tur", "GA-DS", "HyS-Com", "HyS-Com-DS", "HyS-Com-GA", "HyS-Com-Tur", "HyS-DS", "HyS-GA", "HyS-Log", "HyS-Tur", "Log-Tur"]}], "comisiones_mixtas": 23, "carreras_incl": [{"inscriptos": 298, "Promocionó": 51, "Regular": 21, "Insuficiente": 15, "Abandonó": 87, "Ausente": 124, "p_Promocionó": 17.1, "p_Regular": 7.0, "p_Insuficiente": 5.0, "p_Abandonó": 29.2, "p_Ausente": 41.6, "evaluados": 87, "p_evaluados": 29.2, "aprobados": 72, "p_aprob_insc": 24.2, "p_aprob_eval": 82.8, "p_promo_eval": 58.6, "nota_prom": 6.21, "nota_med": 7, "comisiones": 9, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 219, "Promocionó": 32, "Regular": 17, "Insuficiente": 11, "Abandonó": 54, "Ausente": 105, "p_Promocionó": 14.6, "p_Regular": 7.8, "p_Insuficiente": 5.0, "p_Abandonó": 24.7, "p_Ausente": 47.9, "evaluados": 60, "p_evaluados": 27.4, "aprobados": 49, "p_aprob_insc": 22.4, "p_aprob_eval": 81.7, "p_promo_eval": 53.3, "nota_prom": 6.27, "nota_med": 7.0, "comisiones": 6, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 200, "Promocionó": 23, "Regular": 19, "Insuficiente": 9, "Abandonó": 54, "Ausente": 95, "p_Promocionó": 11.5, "p_Regular": 9.5, "p_Insuficiente": 4.5, "p_Abandonó": 27.0, "p_Ausente": 47.5, "evaluados": 51, "p_evaluados": 25.5, "aprobados": 42, "p_aprob_insc": 21.0, "p_aprob_eval": 82.4, "p_promo_eval": 45.1, "nota_prom": 6.29, "nota_med": 7, "comisiones": 6, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 232, "Promocionó": 41, "Regular": 23, "Insuficiente": 5, "Abandonó": 62, "Ausente": 101, "p_Promocionó": 17.7, "p_Regular": 9.9, "p_Insuficiente": 2.2, "p_Abandonó": 26.7, "p_Ausente": 43.5, "evaluados": 69, "p_evaluados": 29.7, "aprobados": 64, "p_aprob_insc": 27.6, "p_aprob_eval": 92.8, "p_promo_eval": 59.4, "nota_prom": 7, "nota_med": 7, "comisiones": 7, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 270, "Promocionó": 45, "Regular": 15, "Insuficiente": 13, "Abandonó": 96, "Ausente": 101, "p_Promocionó": 16.7, "p_Regular": 5.6, "p_Insuficiente": 4.8, "p_Abandonó": 35.6, "p_Ausente": 37.4, "evaluados": 73, "p_evaluados": 27.0, "aprobados": 60, "p_aprob_insc": 22.2, "p_aprob_eval": 82.2, "p_promo_eval": 61.6, "nota_prom": 6.44, "nota_med": 7, "comisiones": 9, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 428, "Promocionó": 87, "Regular": 23, "Insuficiente": 13, "Abandonó": 120, "Ausente": 185, "p_Promocionó": 20.3, "p_Regular": 5.4, "p_Insuficiente": 3.0, "p_Abandonó": 28.0, "p_Ausente": 43.2, "evaluados": 123, "p_evaluados": 28.7, "aprobados": 110, "p_aprob_insc": 25.7, "p_aprob_eval": 89.4, "p_promo_eval": 70.7, "nota_prom": 6.98, "nota_med": 7, "comisiones": 12, "sigla": "HyS", "grupo": "Seguridad e Higiene"}], "turnos": [{"grupo": "Mañana", "inscriptos": 365, "Promocionó": 54, "Regular": 32, "Insuficiente": 19, "Abandonó": 62, "Ausente": 198, "p_Promocionó": 14.8, "p_Regular": 8.8, "p_Insuficiente": 5.2, "p_Abandonó": 17.0, "p_Ausente": 54.2, "evaluados": 105, "p_evaluados": 28.8, "aprobados": 86, "p_aprob_insc": 23.6, "p_aprob_eval": 81.9, "p_promo_eval": 51.4, "nota_prom": 6.46, "nota_med": 7, "comisiones": 9}, {"grupo": "Tarde", "inscriptos": 136, "Promocionó": 28, "Regular": 11, "Insuficiente": 7, "Abandonó": 55, "Ausente": 35, "p_Promocionó": 20.6, "p_Regular": 8.1, "p_Insuficiente": 5.1, "p_Abandonó": 40.4, "p_Ausente": 25.7, "evaluados": 46, "p_evaluados": 33.8, "aprobados": 39, "p_aprob_insc": 28.7, "p_aprob_eval": 84.8, "p_promo_eval": 60.9, "nota_prom": 6.43, "nota_med": 7.0, "comisiones": 5}, {"grupo": "Noche", "inscriptos": 263, "Promocionó": 45, "Regular": 13, "Insuficiente": 6, "Abandonó": 98, "Ausente": 101, "p_Promocionó": 17.1, "p_Regular": 4.9, "p_Insuficiente": 2.3, "p_Abandonó": 37.3, "p_Ausente": 38.4, "evaluados": 64, "p_evaluados": 24.3, "aprobados": 58, "p_aprob_insc": 22.1, "p_aprob_eval": 90.6, "p_promo_eval": 70.3, "nota_prom": 6.77, "nota_med": 7.0, "comisiones": 9}], "sin_turno": 0}], "anual": [{"inscriptos": 3834, "Promocionó": 1034, "Regular": 475, "Insuficiente": 170, "Abandonó": 514, "Ausente": 1641, "p_Promocionó": 27.0, "p_Regular": 12.4, "p_Insuficiente": 4.4, "p_Abandonó": 13.4, "p_Ausente": 42.8, "evaluados": 1679, "p_evaluados": 43.8, "aprobados": 1509, "p_aprob_insc": 39.4, "p_aprob_eval": 89.9, "p_promo_eval": 61.6, "nota_prom": 6.89, "nota_med": 7, "comisiones": 85, "anio": 2024, "carreras": [{"inscriptos": 727, "Promocionó": 241, "Regular": 76, "Insuficiente": 30, "Abandonó": 122, "Ausente": 258, "p_Promocionó": 33.1, "p_Regular": 10.5, "p_Insuficiente": 4.1, "p_Abandonó": 16.8, "p_Ausente": 35.5, "evaluados": 347, "p_evaluados": 47.7, "aprobados": 317, "p_aprob_insc": 43.6, "p_aprob_eval": 91.4, "p_promo_eval": 69.5, "nota_prom": 7.06, "nota_med": 7, "comisiones": 14, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 613, "Promocionó": 116, "Regular": 113, "Insuficiente": 30, "Abandonó": 77, "Ausente": 277, "p_Promocionó": 18.9, "p_Regular": 18.4, "p_Insuficiente": 4.9, "p_Abandonó": 12.6, "p_Ausente": 45.2, "evaluados": 259, "p_evaluados": 42.3, "aprobados": 229, "p_aprob_insc": 37.4, "p_aprob_eval": 88.4, "p_promo_eval": 44.8, "nota_prom": 6.8, "nota_med": 7, "comisiones": 14, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 316, "Promocionó": 86, "Regular": 28, "Insuficiente": 12, "Abandonó": 25, "Ausente": 165, "p_Promocionó": 27.2, "p_Regular": 8.9, "p_Insuficiente": 3.8, "p_Abandonó": 7.9, "p_Ausente": 52.2, "evaluados": 126, "p_evaluados": 39.9, "aprobados": 114, "p_aprob_insc": 36.1, "p_aprob_eval": 90.5, "p_promo_eval": 68.3, "nota_prom": 7.14, "nota_med": 7.0, "comisiones": 8, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 441, "Promocionó": 128, "Regular": 48, "Insuficiente": 10, "Abandonó": 62, "Ausente": 193, "p_Promocionó": 29.0, "p_Regular": 10.9, "p_Insuficiente": 2.3, "p_Abandonó": 14.1, "p_Ausente": 43.8, "evaluados": 186, "p_evaluados": 42.2, "aprobados": 176, "p_aprob_insc": 39.9, "p_aprob_eval": 94.6, "p_promo_eval": 68.8, "nota_prom": 7.15, "nota_med": 7.0, "comisiones": 9, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 638, "Promocionó": 162, "Regular": 78, "Insuficiente": 38, "Abandonó": 96, "Ausente": 264, "p_Promocionó": 25.4, "p_Regular": 12.2, "p_Insuficiente": 6.0, "p_Abandonó": 15.0, "p_Ausente": 41.4, "evaluados": 278, "p_evaluados": 43.6, "aprobados": 240, "p_aprob_insc": 37.6, "p_aprob_eval": 86.3, "p_promo_eval": 58.3, "nota_prom": 6.59, "nota_med": 7.0, "comisiones": 16, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 653, "Promocionó": 192, "Regular": 82, "Insuficiente": 26, "Abandonó": 83, "Ausente": 270, "p_Promocionó": 29.4, "p_Regular": 12.6, "p_Insuficiente": 4.0, "p_Abandonó": 12.7, "p_Ausente": 41.3, "evaluados": 300, "p_evaluados": 45.9, "aprobados": 274, "p_aprob_insc": 42.0, "p_aprob_eval": 91.3, "p_promo_eval": 64.0, "nota_prom": 7.03, "nota_med": 7.0, "comisiones": 16, "sigla": "HyS", "grupo": "Seguridad e Higiene"}, {"inscriptos": 416, "Promocionó": 105, "Regular": 44, "Insuficiente": 22, "Abandonó": 41, "Ausente": 204, "p_Promocionó": 25.2, "p_Regular": 10.6, "p_Insuficiente": 5.3, "p_Abandonó": 9.9, "p_Ausente": 49.0, "evaluados": 171, "p_evaluados": 41.1, "aprobados": 149, "p_aprob_insc": 35.8, "p_aprob_eval": 87.1, "p_promo_eval": 61.4, "nota_prom": 6.54, "nota_med": 7, "comisiones": 7, "sigla": "MIX", "grupo": "Comisiones mixtas", "combinaciones": ["GA-HyS", "GA-Tur", "HyS-Com", "HyS-DS", "HyS-Log", "Log-DS"]}, {"inscriptos": 30, "Promocionó": 4, "Regular": 6, "Insuficiente": 2, "Abandonó": 8, "Ausente": 10, "p_Promocionó": 13.3, "p_Regular": 20.0, "p_Insuficiente": 6.7, "p_Abandonó": 26.7, "p_Ausente": 33.3, "evaluados": 12, "p_evaluados": 40.0, "aprobados": 10, "p_aprob_insc": 33.3, "p_aprob_eval": 83.3, "p_promo_eval": 33.3, "nota_prom": 5.42, "nota_med": 6.0, "comisiones": 1, "sigla": "SD", "grupo": "Sin dato de carrera"}], "turnos": [{"grupo": "Mañana", "inscriptos": 1566, "Promocionó": 488, "Regular": 240, "Insuficiente": 73, "Abandonó": 246, "Ausente": 519, "p_Promocionó": 31.2, "p_Regular": 15.3, "p_Insuficiente": 4.7, "p_Abandonó": 15.7, "p_Ausente": 33.1, "evaluados": 801, "p_evaluados": 51.1, "aprobados": 728, "p_aprob_insc": 46.5, "p_aprob_eval": 90.9, "p_promo_eval": 60.9, "nota_prom": 7.06, "nota_med": 7, "comisiones": 34}, {"grupo": "Tarde", "inscriptos": 775, "Promocionó": 209, "Regular": 97, "Insuficiente": 46, "Abandonó": 95, "Ausente": 328, "p_Promocionó": 27.0, "p_Regular": 12.5, "p_Insuficiente": 5.9, "p_Abandonó": 12.3, "p_Ausente": 42.3, "evaluados": 352, "p_evaluados": 45.4, "aprobados": 306, "p_aprob_insc": 39.5, "p_aprob_eval": 86.9, "p_promo_eval": 59.4, "nota_prom": 6.63, "nota_med": 7.0, "comisiones": 17}, {"grupo": "Noche", "inscriptos": 1463, "Promocionó": 333, "Regular": 132, "Insuficiente": 49, "Abandonó": 165, "Ausente": 784, "p_Promocionó": 22.8, "p_Regular": 9.0, "p_Insuficiente": 3.3, "p_Abandonó": 11.3, "p_Ausente": 53.6, "evaluados": 514, "p_evaluados": 35.1, "aprobados": 465, "p_aprob_insc": 31.8, "p_aprob_eval": 90.5, "p_promo_eval": 64.8, "nota_prom": 6.83, "nota_med": 7.0, "comisiones": 33}]}, {"inscriptos": 4216, "Promocionó": 1161, "Regular": 546, "Insuficiente": 274, "Abandonó": 883, "Ausente": 1352, "p_Promocionó": 27.5, "p_Regular": 13.0, "p_Insuficiente": 6.5, "p_Abandonó": 20.9, "p_Ausente": 32.1, "evaluados": 1981, "p_evaluados": 47.0, "aprobados": 1707, "p_aprob_insc": 40.5, "p_aprob_eval": 86.2, "p_promo_eval": 58.6, "nota_prom": 6.51, "nota_med": 7, "comisiones": 90, "anio": 2025, "carreras": [{"inscriptos": 781, "Promocionó": 233, "Regular": 106, "Insuficiente": 40, "Abandonó": 166, "Ausente": 236, "p_Promocionó": 29.8, "p_Regular": 13.6, "p_Insuficiente": 5.1, "p_Abandonó": 21.3, "p_Ausente": 30.2, "evaluados": 379, "p_evaluados": 48.5, "aprobados": 339, "p_aprob_insc": 43.4, "p_aprob_eval": 89.4, "p_promo_eval": 61.5, "nota_prom": 6.64, "nota_med": 7, "comisiones": 17, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 824, "Promocionó": 275, "Regular": 100, "Insuficiente": 32, "Abandonó": 134, "Ausente": 283, "p_Promocionó": 33.4, "p_Regular": 12.1, "p_Insuficiente": 3.9, "p_Abandonó": 16.3, "p_Ausente": 34.3, "evaluados": 407, "p_evaluados": 49.4, "aprobados": 375, "p_aprob_insc": 45.5, "p_aprob_eval": 92.1, "p_promo_eval": 67.6, "nota_prom": 7.13, "nota_med": 7, "comisiones": 17, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 528, "Promocionó": 122, "Regular": 54, "Insuficiente": 40, "Abandonó": 124, "Ausente": 188, "p_Promocionó": 23.1, "p_Regular": 10.2, "p_Insuficiente": 7.6, "p_Abandonó": 23.5, "p_Ausente": 35.6, "evaluados": 216, "p_evaluados": 40.9, "aprobados": 176, "p_aprob_insc": 33.3, "p_aprob_eval": 81.5, "p_promo_eval": 56.5, "nota_prom": 6.3, "nota_med": 7.0, "comisiones": 11, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 561, "Promocionó": 182, "Regular": 69, "Insuficiente": 54, "Abandonó": 132, "Ausente": 124, "p_Promocionó": 32.4, "p_Regular": 12.3, "p_Insuficiente": 9.6, "p_Abandonó": 23.5, "p_Ausente": 22.1, "evaluados": 305, "p_evaluados": 54.4, "aprobados": 251, "p_aprob_insc": 44.7, "p_aprob_eval": 82.3, "p_promo_eval": 59.7, "nota_prom": 6.38, "nota_med": 7, "comisiones": 11, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 646, "Promocionó": 177, "Regular": 88, "Insuficiente": 42, "Abandonó": 142, "Ausente": 197, "p_Promocionó": 27.4, "p_Regular": 13.6, "p_Insuficiente": 6.5, "p_Abandonó": 22.0, "p_Ausente": 30.5, "evaluados": 307, "p_evaluados": 47.5, "aprobados": 265, "p_aprob_insc": 41.0, "p_aprob_eval": 86.3, "p_promo_eval": 57.7, "nota_prom": 6.47, "nota_med": 7, "comisiones": 14, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 876, "Promocionó": 172, "Regular": 129, "Insuficiente": 66, "Abandonó": 185, "Ausente": 324, "p_Promocionó": 19.6, "p_Regular": 14.7, "p_Insuficiente": 7.5, "p_Abandonó": 21.1, "p_Ausente": 37.0, "evaluados": 367, "p_evaluados": 41.9, "aprobados": 301, "p_aprob_insc": 34.4, "p_aprob_eval": 82.0, "p_promo_eval": 46.9, "nota_prom": 5.96, "nota_med": 6, "comisiones": 20, "sigla": "HyS", "grupo": "Seguridad e Higiene"}], "turnos": [{"grupo": "Mañana", "inscriptos": 1681, "Promocionó": 505, "Regular": 279, "Insuficiente": 129, "Abandonó": 278, "Ausente": 490, "p_Promocionó": 30.0, "p_Regular": 16.6, "p_Insuficiente": 7.7, "p_Abandonó": 16.5, "p_Ausente": 29.1, "evaluados": 913, "p_evaluados": 54.3, "aprobados": 784, "p_aprob_insc": 46.6, "p_aprob_eval": 85.9, "p_promo_eval": 55.3, "nota_prom": 6.49, "nota_med": 7, "comisiones": 34}, {"grupo": "Tarde", "inscriptos": 877, "Promocionó": 257, "Regular": 105, "Insuficiente": 65, "Abandonó": 204, "Ausente": 246, "p_Promocionó": 29.3, "p_Regular": 12.0, "p_Insuficiente": 7.4, "p_Abandonó": 23.3, "p_Ausente": 28.1, "evaluados": 427, "p_evaluados": 48.7, "aprobados": 362, "p_aprob_insc": 41.3, "p_aprob_eval": 84.8, "p_promo_eval": 60.2, "nota_prom": 6.43, "nota_med": 7, "comisiones": 20}, {"grupo": "Noche", "inscriptos": 1658, "Promocionó": 399, "Regular": 162, "Insuficiente": 80, "Abandonó": 401, "Ausente": 616, "p_Promocionó": 24.1, "p_Regular": 9.8, "p_Insuficiente": 4.8, "p_Abandonó": 24.2, "p_Ausente": 37.2, "evaluados": 641, "p_evaluados": 38.7, "aprobados": 561, "p_aprob_insc": 33.8, "p_aprob_eval": 87.5, "p_promo_eval": 62.2, "nota_prom": 6.59, "nota_med": 7, "comisiones": 36}]}, {"inscriptos": 4406, "Promocionó": 1191, "Regular": 574, "Insuficiente": 239, "Abandonó": 988, "Ausente": 1414, "p_Promocionó": 27.0, "p_Regular": 13.0, "p_Insuficiente": 5.4, "p_Abandonó": 22.4, "p_Ausente": 32.1, "evaluados": 2004, "p_evaluados": 45.5, "aprobados": 1765, "p_aprob_insc": 40.1, "p_aprob_eval": 88.1, "p_promo_eval": 59.4, "nota_prom": 6.64, "nota_med": 7.0, "comisiones": 83, "anio": 2026, "carreras": [{"inscriptos": 744, "Promocionó": 245, "Regular": 118, "Insuficiente": 36, "Abandonó": 157, "Ausente": 188, "p_Promocionó": 32.9, "p_Regular": 15.9, "p_Insuficiente": 4.8, "p_Abandonó": 21.1, "p_Ausente": 25.3, "evaluados": 399, "p_evaluados": 53.6, "aprobados": 363, "p_aprob_insc": 48.8, "p_aprob_eval": 91.0, "p_promo_eval": 61.4, "nota_prom": 6.67, "nota_med": 7, "comisiones": 12, "sigla": "Com", "grupo": "Comercio Internacional"}, {"inscriptos": 808, "Promocionó": 233, "Regular": 132, "Insuficiente": 45, "Abandonó": 137, "Ausente": 261, "p_Promocionó": 28.8, "p_Regular": 16.3, "p_Insuficiente": 5.6, "p_Abandonó": 17.0, "p_Ausente": 32.3, "evaluados": 410, "p_evaluados": 50.7, "aprobados": 365, "p_aprob_insc": 45.2, "p_aprob_eval": 89.0, "p_promo_eval": 56.8, "nota_prom": 6.89, "nota_med": 7.0, "comisiones": 13, "sigla": "GA", "grupo": "Gestión Aeroportuaria"}, {"inscriptos": 598, "Promocionó": 163, "Regular": 69, "Insuficiente": 17, "Abandonó": 160, "Ausente": 189, "p_Promocionó": 27.3, "p_Regular": 11.5, "p_Insuficiente": 2.8, "p_Abandonó": 26.8, "p_Ausente": 31.6, "evaluados": 249, "p_evaluados": 41.6, "aprobados": 232, "p_aprob_insc": 38.8, "p_aprob_eval": 93.2, "p_promo_eval": 65.5, "nota_prom": 6.81, "nota_med": 7, "comisiones": 10, "sigla": "Log", "grupo": "Logística"}, {"inscriptos": 443, "Promocionó": 169, "Regular": 55, "Insuficiente": 18, "Abandonó": 80, "Ausente": 121, "p_Promocionó": 38.1, "p_Regular": 12.4, "p_Insuficiente": 4.1, "p_Abandonó": 18.1, "p_Ausente": 27.3, "evaluados": 242, "p_evaluados": 54.6, "aprobados": 224, "p_aprob_insc": 50.6, "p_aprob_eval": 92.6, "p_promo_eval": 69.8, "nota_prom": 7.18, "nota_med": 8.0, "comisiones": 7, "sigla": "Tur", "grupo": "Turismo"}, {"inscriptos": 339, "Promocionó": 71, "Regular": 47, "Insuficiente": 40, "Abandonó": 80, "Ausente": 101, "p_Promocionó": 20.9, "p_Regular": 13.9, "p_Insuficiente": 11.8, "p_Abandonó": 23.6, "p_Ausente": 29.8, "evaluados": 158, "p_evaluados": 46.6, "aprobados": 118, "p_aprob_insc": 34.8, "p_aprob_eval": 74.7, "p_promo_eval": 44.9, "nota_prom": 5.68, "nota_med": 6.0, "comisiones": 6, "sigla": "DS", "grupo": "Desarrollo de Software"}, {"inscriptos": 710, "Promocionó": 183, "Regular": 97, "Insuficiente": 51, "Abandonó": 159, "Ausente": 220, "p_Promocionó": 25.8, "p_Regular": 13.7, "p_Insuficiente": 7.2, "p_Abandonó": 22.4, "p_Ausente": 31.0, "evaluados": 331, "p_evaluados": 46.6, "aprobados": 280, "p_aprob_insc": 39.4, "p_aprob_eval": 84.6, "p_promo_eval": 55.3, "nota_prom": 6.29, "nota_med": 7, "comisiones": 12, "sigla": "HyS", "grupo": "Seguridad e Higiene"}, {"inscriptos": 764, "Promocionó": 127, "Regular": 56, "Insuficiente": 32, "Abandonó": 215, "Ausente": 334, "p_Promocionó": 16.6, "p_Regular": 7.3, "p_Insuficiente": 4.2, "p_Abandonó": 28.1, "p_Ausente": 43.7, "evaluados": 215, "p_evaluados": 28.1, "aprobados": 183, "p_aprob_insc": 24.0, "p_aprob_eval": 85.1, "p_promo_eval": 59.1, "nota_prom": 6.54, "nota_med": 7, "comisiones": 23, "sigla": "MIX", "grupo": "Comisiones mixtas", "combinaciones": ["Com-DS", "Com-GA", "Com-Log", "Com-Tur", "DS-Log", "DS-Tur", "GA-DS", "HyS-Com", "HyS-Com-DS", "HyS-Com-GA", "HyS-Com-Tur", "HyS-DS", "HyS-GA", "HyS-Log", "HyS-Tur", "Log-Tur"]}], "turnos": [{"grupo": "Mañana", "inscriptos": 1708, "Promocionó": 520, "Regular": 269, "Insuficiente": 125, "Abandonó": 257, "Ausente": 537, "p_Promocionó": 30.4, "p_Regular": 15.7, "p_Insuficiente": 7.3, "p_Abandonó": 15.0, "p_Ausente": 31.4, "evaluados": 914, "p_evaluados": 53.5, "aprobados": 789, "p_aprob_insc": 46.2, "p_aprob_eval": 86.3, "p_promo_eval": 56.9, "nota_prom": 6.64, "nota_med": 7.0, "comisiones": 30}, {"grupo": "Tarde", "inscriptos": 1104, "Promocionó": 261, "Regular": 150, "Insuficiente": 74, "Abandonó": 276, "Ausente": 343, "p_Promocionó": 23.6, "p_Regular": 13.6, "p_Insuficiente": 6.7, "p_Abandonó": 25.0, "p_Ausente": 31.1, "evaluados": 485, "p_evaluados": 43.9, "aprobados": 411, "p_aprob_insc": 37.2, "p_aprob_eval": 84.7, "p_promo_eval": 53.8, "nota_prom": 6.31, "nota_med": 7, "comisiones": 22}, {"grupo": "Noche", "inscriptos": 1594, "Promocionó": 410, "Regular": 155, "Insuficiente": 40, "Abandonó": 455, "Ausente": 534, "p_Promocionó": 25.7, "p_Regular": 9.7, "p_Insuficiente": 2.5, "p_Abandonó": 28.5, "p_Ausente": 33.5, "evaluados": 605, "p_evaluados": 38.0, "aprobados": 565, "p_aprob_insc": 35.4, "p_aprob_eval": 93.4, "p_promo_eval": 67.8, "nota_prom": 6.9, "nota_med": 7, "comisiones": 31}]}]};
+const TXT = {"lead": "Entre 2024 y 2026 las actas de Alfabetización Académica registraron <b>12.456</b> inscripciones. Cuatro de cada diez estudiantes aprobaron la cursada en cada año, y entre quienes llegaron a ser evaluados la aprobación se ubicó entre el <b>80 %</b> y el <b>91 %</b>. La dificultad central se expresa en la permanencia: alrededor de la mitad de los inscriptos del primer semestre y casi dos tercios de los del segundo cuatrimestre no completaron la cursada, con el valor más alto en el segundo cuatrimestre de 2026 (<b>71,8 %</b>). Por carrera, Comercio Internacional y Turismo obtienen los resultados más altos en los primeros semestres y Logística se ubica por debajo del promedio en todos los períodos; por turno, la mañana aprueba en mayor proporción en los primeros semestres y la tarde en los segundos cuatrimestres.", "PS2024": "En el primer semestre de 2024 se registraron <b>3.102</b> estudiantes en 52 comisiones. Aprobó el <b>41,2 %</b> (29,2 % por promoción y 12,1 % como regular) y no completó la cursada el 54,0 %, con un predominio del registro como ausente (43,1 %) sobre el abandono (10,9 %). Entre los evaluados, el 89,8 % aprobó, con una nota promedio de 6,91. Por carrera, Comercio Internacional obtuvo la mayor aprobación (46,9 %) y Gestión Aeroportuaria la menor (37,9 %); las siete comisiones mixtas se ubicaron por debajo de todas las carreras (35,8 %). Por turno, la mañana alcanzó un 50,3 % de aprobación y la noche un 32,1 %; la diferencia se asocia a la proporción de estudiantes que no completaron, que en la noche llega al 64,3 %.", "SC2024": "En el segundo cuatrimestre de 2024 se registraron <b>732</b> estudiantes en 33 comisiones. Aprobó el <b>31,4 %</b> y no completó el 65,3 % (41,4 % ausentes y 23,9 % abandonos). Entre quienes fueron evaluados, la aprobación fue del 90,6 %, el valor más alto de los seis períodos, con una nota promedio de 6,78. Por carrera, Gestión Aeroportuaria registró la mayor aprobación (35,4 %) y Logística la menor (25,7 %), en grupos de entre 74 y 160 estudiantes. Los tres turnos presentan valores próximos (entre el 30,3 % y el 34,5 %), con la tarde levemente por encima.", "PS2025": "En el primer semestre de 2025 se registraron <b>3.445</b> estudiantes en 55 comisiones. Aprobó el <b>42,7 %</b> y no completó el 51,0 %; a diferencia de 2024, el abandono duplica su peso (20,6 %) y los ausentes descienden al 30,4 %. La aprobación entre evaluados fue del 87,2 % y la nota promedio de 6,58. Gestión Aeroportuaria obtuvo la mayor aprobación (48,6 %), seguida por Comercio Internacional (46,6 %), mientras que Logística (35,1 %) y Seguridad e Higiene (36,8 %) registraron las menores; en Seguridad e Higiene se observa además la nota promedio más baja (6,01). El turno mañana vuelve a superar a la noche (51,9 % frente a 34,5 %).", "SC2025": "En el segundo cuatrimestre de 2025 se registraron <b>771</b> estudiantes en 35 comisiones. Aprobó el <b>30,6 %</b> y no completó el 61,9 %. Este período presenta la mayor proporción de calificaciones insuficientes de la serie (7,5 % de los inscriptos), lo que se expresa en la aprobación entre evaluados más baja (80,3 %) y en la menor nota promedio (6,09). Turismo obtuvo la mayor aprobación (42,1 %) y Seguridad e Higiene la menor (22,5 %). El turno tarde alcanzó el 42,3 %, frente al 26,1 % de la mañana y el 30,9 % de la noche; en la mañana, además, la aprobación entre evaluados fue la más baja del período (74,2 %).", "PS2026": "En el primer semestre de 2026 se registraron <b>3.642</b> estudiantes en 60 comisiones, la matrícula más alta de la serie. Aprobó el <b>43,4 %</b> (29,2 % por promoción y 14,2 % como regular) y no completó el 50,9 %. Entre los evaluados aprobó el 88,4 %, con una nota promedio de 6,65. Turismo (50,6 %) y Comercio Internacional (48,8 %) obtuvieron la mayor aprobación; Desarrollo de Software registró la menor (34,8 %) y es la única carrera con una aprobación entre evaluados inferior al 80 % (74,7 %). El turno mañana alcanza el 52,3 %, frente al 38,4 % de la tarde y el 38,1 % de la noche; la noche, en cambio, presenta la mayor aprobación entre evaluados (93,7 %).", "SC2026": "En el segundo cuatrimestre de 2026 se registraron <b>764</b> estudiantes en 23 comisiones. Aprobó el <b>24,0 %</b>, el valor más bajo de la serie, y no completó el 71,8 % (43,7 % ausentes y 28,1 % abandonos). Solo el 28,1 % llegó a ser evaluado; entre ellos, la aprobación fue del 85,1 % y la nota promedio de 6,54. Todas las comisiones fueron mixtas, por lo que el análisis por carrera es aproximado: los valores van del 21,0 % en las comisiones con estudiantes de Logística al 27,6 % en las que incluyen Turismo. Por turno, la tarde obtuvo la mayor aprobación (28,7 %) y la noche la menor (22,1 %)."};
+(function(){
+  const f1 = v => v == null ? '—' : v.toLocaleString('es-AR', {minimumFractionDigits:1, maximumFractionDigits:1});
+  const f2 = v => v == null ? '—' : v.toLocaleString('es-AR', {minimumFractionDigits:2, maximumFractionDigits:2});
+  const fi = v => v == null ? '—' : v.toLocaleString('es-AR');
+  const NAME = p => (p.tipo === 'PS' ? 'Primer semestre ' : 'Segundo cuatrimestre ') + p.anio;
+  const SHORT = p => (p.tipo === 'PS' ? '1.º sem. ' : '2.º cuat. ') + p.anio;
+  const COND = [['Promocionó','--c-promo'],['Regular','--c-reg'],['Insuficiente','--c-insuf'],['Abandonó','--c-aband'],['Ausente','--c-aus']];
+  const CORTO = {Com:'Comercio Int.', GA:'Gest. Aeroport.', Log:'Logística', Tur:'Turismo', DS:'Des. Software', HyS:'Seg. e Higiene', MIX:'Mixtas', SD:'Sin dato'};
+  const ORD = ['Com','GA','Log','Tur','DS','HyS'];
+  const YRC = ['#a9bde0','#5a7fbf','#002C77'];
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const el = (t, a={}, ...k) => { const e = document.createElement(t); Object.assign(e, a); k.forEach(c => e.append(c)); return e; };
+  const per = id => D.periodos.find(p => p.id === id);
+  const PS = D.periodos.filter(p => p.tipo === 'PS'), SC = D.periodos.filter(p => p.tipo === 'SC');
+  const draws = []; const reg = fn => draws.push(fn);
+  const hex = sig => { const h = el('span', {className:'aa-hex'}); h.style.background = `var(--car-${sig})`; return h; };
+
+  function tipFor(host){
+    let t = host.querySelector(':scope > .aa-tip');
+    if (!t) { t = el('div', {className:'aa-tip', hidden:true}); host.appendChild(t); }
+    return {
+      show(ev, lines){
+        t.replaceChildren(...lines.map((s,i) => { const d = el('div', {textContent:s}); if (!i) d.style.fontWeight = '600'; return d; }));
+        t.hidden = false;
+        const b = host.getBoundingClientRect();
+        let x = ev.clientX - b.left + 12, y = ev.clientY - b.top + 12;
+        if (x + t.offsetWidth > b.width) x = Math.max(0, ev.clientX - b.left - t.offsetWidth - 12);
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide(){ t.hidden = true; }
+    };
+  }
+  function legend(sel, items){
+    document.querySelectorAll(sel).forEach(l => l.replaceChildren(...items.map(([txt, c, op]) => { const s = el('span', {textContent: txt}); s.style.setProperty('--sw', c.startsWith('--') ? `var(${c})` : c); if (op) s.style.opacity = op; return s; })));
+  }
+  legend('.lg-cond', COND.map(([k,c]) => [k, c]));
+  legend('.lg-notas', [['Insuficiente (menos de 4)','--c-insuf'],['Regular (4 a 6)','--c-reg'],['Promoción (7 o más)','--c-promo']]);
+  legend('.lg-anios', [['2024',YRC[0]],['2025',YRC[1]],['2026',YRC[2]]]);
+  legend('.lg-anios-sc', [['2024',YRC[0]],['2025',YRC[1]],['2026 (aproximación)','rgba(0,44,119,.45)']]);
+  legend('.lg-per', [['Primer semestre','--c-ps'],['Segundo cuatrimestre','--c-sc']]);
+
+  function condRow(host, tip, label, sub, d, extra, icon){
+    const tr = el('div', {className:'aa-hb-track'});
+    COND.forEach(([k,c]) => { const s = el('div'); s.style.width = d['p_'+k] + '%'; s.style.background = `var(${c})`;
+      s.addEventListener('mousemove', ev => tip.show(ev, [label, `${k}: ${f1(d['p_'+k])} % (${fi(d[k])} estudiantes)`, `Aprobación entre evaluados: ${f1(d.p_aprob_eval)} %`, `Nota promedio: ${f2(d.nota_prom)}`, ...(extra || [])]));
+      s.addEventListener('mouseleave', () => tip.hide()); tr.appendChild(s); });
+    const lab = el('div', {className:'aa-hb-lab'}); if (icon) lab.appendChild(hex(icon)); lab.append(label, el('small', {textContent: sub}));
+    host.appendChild(el('div', {className:'aa-hb-row'}, lab, tr, el('div', {className:'aa-hb-val', textContent: f1(d.p_aprob_insc) + ' % aprobó'})));
+  }
+  function stacked(host, rows){
+    host.replaceChildren(); const tip = tipFor(host);
+    rows.forEach(r => condRow(host, tip, r.label, fi(r.d.inscriptos) + ' inscriptos · ' + r.d.comisiones + ' com.', r.d));
+  }
+  function groupBars(host, groups, icons){
+    host.replaceChildren(); const tip = tipFor(host);
+    groups.forEach(g => condRow(host, tip, g.grupo, fi(g.inscriptos) + ' inscriptos · ' + g.comisiones + ' com.', g, g.combinaciones ? ['Combinaciones: ' + g.combinaciones.join(', ')] : null, icons ? g.sigla : null));
+  }
+  function vbars(host, cats, series, o={}){
+    host.replaceChildren(); const tip = tipFor(host);
+    const W = Math.max(300, host.clientWidth), H = o.h || 240, m = {t:20,r:6,b:o.icons ? 40 : 28,l:6};
+    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('role','img'); svg.setAttribute('aria-label', o.aria || '');
+    const max = o.max || Math.max(...series.flatMap(s => s.values.map(v => v ?? 0))) * 1.15 || 1;
+    const gw = (W - m.l - m.r) / cats.length, pad = gw * 0.14, bw = (gw - 2*pad) / series.length;
+    const y = v => H - m.b - (H - m.t - m.b) * v / max;
+    const mk = (t, at, txt) => { const e = document.createElementNS(ns, t); for (const k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; svg.appendChild(e); return e; };
+    mk('line', {x1:m.l, x2:W-m.r, y1:H-m.b, y2:H-m.b, stroke: css('--chart-axis')});
+    cats.forEach((c, i) => {
+      series.forEach((s, j) => {
+        const v = s.values[i]; if (v == null) return;
+        const x = m.l + i*gw + pad + j*bw;
+        const r = mk('rect', {x: x + 1, width: Math.max(1, bw - 2), y: y(v), height: Math.max(0, H - m.b - y(v)), rx: 2, fill: s.color(i)});
+        if (s.op && s.op(i)) r.setAttribute('fill-opacity', s.op(i));
+        if (bw > 26) mk('text', {x: x + bw/2, y: y(v) - 4, 'text-anchor':'middle', class:'aa-vlab', 'font-size': bw < 34 ? 10 : 12.5}, o.lab ? o.lab(v) : fi(v));
+        r.addEventListener('mousemove', ev => tip.show(ev, s.tip(i, v))); r.addEventListener('mouseleave', () => tip.hide());
+      });
+      const cx = m.l + i*gw + gw/2;
+      if (o.icons) mk('path', {d: hexPath(cx, H - m.b + 9, 5), fill: css('--car-' + o.icons[i])});
+      const narrow = gw < 78 && o.short;
+      mk('text', {x: cx, y: H - m.b + (o.icons ? 30 : 16), 'text-anchor':'middle'}, narrow ? o.short[i] : c);
+    });
+    host.appendChild(svg);
+  }
+  const hexPath = (cx, cy, r) => { const p = []; for (let k = 0; k < 6; k++) { const a = Math.PI/3*k - Math.PI/2; p.push((cx + r*Math.cos(a)).toFixed(1) + ',' + (cy + r*Math.sin(a)).toFixed(1)); } return 'M' + p.join('L') + 'Z'; };
+  function dots(host, groups){
+    host.replaceChildren(); const tip = tipFor(host);
+    const W = Math.max(300, host.clientWidth), rowH = 46, m = {l: 78, r: 14, t: 6, b: 24}, H = m.t + m.b + rowH * groups.length;
+    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('width', W); svg.setAttribute('height', H);
+    const mk = (t, at, txt) => { const e = document.createElementNS(ns, t); for (const k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; svg.appendChild(e); return e; };
+    const x = v => m.l + (W - m.l - m.r) * v / 100;
+    [0,20,40,60,80,100].forEach(v => { mk('line', {x1:x(v), x2:x(v), y1:m.t, y2:H-m.b, stroke: css('--chart-grid')}); mk('text', {x:x(v), y:H-m.b+15, 'text-anchor':'middle'}, v + ' %'); });
+    groups.forEach((g, gi) => {
+      const cy = m.t + rowH*gi + rowH/2;
+      mk('text', {x: 0, y: cy + 4}, g.label);
+      const vals = g.values.slice().sort((a,b) => a-b), n = vals.length, med = n % 2 ? vals[(n-1)/2] : (vals[n/2-1] + vals[n/2]) / 2;
+      g.values.forEach((v, i) => { const c = mk('circle', {cx: x(v), cy: cy + ((i*7) % 21) - 10, r: 4, fill: g.color, 'fill-opacity': .55}); c.addEventListener('mousemove', ev => tip.show(ev, [g.label, f1(v) + ' % de aprobación en esta comisión'])); c.addEventListener('mouseleave', () => tip.hide()); });
+      const l = mk('line', {x1:x(med), x2:x(med), y1: cy-16, y2: cy+16, stroke: css('--color-fg'), 'stroke-width': 2});
+      l.addEventListener('mousemove', ev => tip.show(ev, [g.label, 'Mediana: ' + f1(med) + ' %', n + ' comisiones', 'Rango: ' + f1(vals[0]) + ' % a ' + f1(vals[n-1]) + ' %'])); l.addEventListener('mouseleave', () => tip.hide());
+    });
+    host.appendChild(svg);
+  }
+  function kpis(host, items){
+    host.replaceChildren(...items.map(([lab, val, foot]) => el('div', {className:'aa-card aa-kpi'}, el('div', {className:'aa-k-label', textContent: lab}), el('div', {className:'aa-k-val', textContent: val}), el('div', {className:'aa-k-foot', textContent: foot}))));
+  }
+  // table: rows = groups, cols = years
+  function gtable(host, keys, labelOf, getters, years, icons){
+    const th = el('tr', {}, el('th', {textContent: icons ? 'Carrera' : 'Turno'}), ...years.map(y => el('th', {textContent: y})));
+    const body = keys.map(k => {
+      const lab = el('td'); if (icons) lab.appendChild(hex(k)); lab.append(labelOf(k));
+      return el('tr', {}, lab, ...getters.map(g => { const d = g(k); return el('td', {textContent: d ? `${f1(d.p_aprob_insc)} / ${f1(d.p_Abandonó + d.p_Ausente)} / ${f1(d.p_aprob_eval)}` : '—'}); }));
+    });
+    host.replaceChildren(el('thead', {}, th), el('tbody', {}, ...body));
+  }
+  const pVal = (p) => [
+    ['Inscriptos en actas', fi(p.inscriptos), p.comisiones + ' comisiones'],
+    ['Aprobaron', f1(p.p_aprob_insc) + ' %', f1(p.p_Promocionó) + ' % promocionó · ' + f1(p.p_Regular) + ' % regular'],
+    ['No completaron', f1(p.p_Abandonó + p.p_Ausente) + ' %', f1(p.p_Ausente) + ' % ausente · ' + f1(p.p_Abandonó) + ' % abandonó'],
+    ['Evaluados', fi(p.evaluados), f1(p.p_evaluados) + ' % de los inscriptos'],
+    ['Aprobación entre evaluados', f1(p.p_aprob_eval) + ' %', f1(p.p_promo_eval) + ' % con promoción'],
+    ['Nota promedio', f2(p.nota_prom), 'entre evaluados · mediana ' + p.nota_med]];
+
+  // Tab 1
+  let cur = 'PS2026';
+  const pills = document.getElementById('pills');
+  D.periodos.forEach(p => { const b = el('button', {textContent: SHORT(p)}); b.dataset.id = p.id; b.addEventListener('click', () => { cur = p.id; drawPer(); }); pills.appendChild(b); });
+  function drawPer(){
+    const p = per(cur);
+    pills.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === cur));
+    document.getElementById('p-title').textContent = NAME(p);
+    document.getElementById('p-text').innerHTML = TXT[cur];
+    kpis(document.getElementById('p-kpis'), pVal(p));
+    stacked(document.getElementById('p-cond'), [{label: NAME(p), d: p}]);
+    const allMix = p.carreras.length === 1 && p.carreras[0].sigla === 'MIX';
+    const note = document.getElementById('p-car-note');
+    if (allMix) {
+      document.getElementById('p-car-desc').textContent = 'Aproximación por participación: cada comisión mixta se cuenta en todas las carreras que reúne. El valor de la derecha es el porcentaje de inscriptos que aprobó.';
+      groupBars(document.getElementById('p-car'), p.carreras_incl, true);
+      note.hidden = false; note.textContent = 'Las 23 comisiones de este período reunieron estudiantes de dos o tres carreras y las actas no indican la carrera de cada estudiante. Por eso los grupos se superponen (sus totales superan los ' + fi(p.inscriptos) + ' inscriptos) y las diferencias entre carreras quedan atenuadas. Los valores deben leerse como una aproximación.';
+    } else {
+      document.getElementById('p-car-desc').textContent = 'Condición final por carrera en comisiones de una sola carrera. El valor de la derecha es el porcentaje de inscriptos que aprobó.';
+      groupBars(document.getElementById('p-car'), p.carreras, true);
+      const mix = p.carreras.find(g => g.sigla === 'MIX'), sd = p.carreras.find(g => g.sigla === 'SD');
+      const parts = [];
+      if (mix) parts.push(`«Comisiones mixtas» reúne ${mix.comisiones} comisiones compartidas por dos carreras (${mix.combinaciones.map(c => c.split('-').map(k => CORTO[k]).join(' y ')).join('; ')}). Como las actas no indican la carrera de cada estudiante, se informan como un grupo propio y no se suman a ninguna carrera.`);
+      if (sd) parts.push('«Sin dato de carrera» corresponde a una comisión que no figura en el listado de nombres de comisión.');
+      note.hidden = !parts.length; note.textContent = parts.join(' ');
+    }
+    groupBars(document.getElementById('p-tur'), p.turnos);
+    const nc = i => i < 4 ? css('--c-insuf') : (i < 7 ? css('--c-reg') : css('--c-promo'));
+    vbars(document.getElementById('p-notas'), p.notas.map(n => String(n.nota)), [{values: p.notas.map(n => n.n), color: i => nc(i+1), tip: (i,v) => ['Nota ' + (i+1), fi(v) + ' estudiantes']}], {aria: 'Distribución de notas'});
+    dots(document.getElementById('p-dots'), [{label: SHORT(p), values: p.comisiones_dist, color: css(p.tipo === 'PS' ? '--c-ps' : '--c-sc')}]);
+  }
+  reg(drawPer);
+
+  // comparisons
+  function cmpKpis(host, L){
+    const a = L[0], b = L[L.length-1], d = (x,y) => (y - x >= 0 ? '+' : '') + f1(y - x) + ' pts';
+    kpis(host, [
+      ['Inscriptos ' + b.anio, fi(b.inscriptos), (b.inscriptos >= a.inscriptos ? '+' : '') + f1(100*(b.inscriptos/a.inscriptos-1)) + ' % respecto de ' + a.anio],
+      ['Aprobaron ' + b.anio, f1(b.p_aprob_insc) + ' %', d(a.p_aprob_insc, b.p_aprob_insc) + ' respecto de ' + a.anio],
+      ['No completaron ' + b.anio, f1(b.p_Abandonó + b.p_Ausente) + ' %', d(a.p_Abandonó + a.p_Ausente, b.p_Abandonó + b.p_Ausente) + ' respecto de ' + a.anio],
+      ['Aprobación entre evaluados ' + b.anio, f1(b.p_aprob_eval) + ' %', d(a.p_aprob_eval, b.p_aprob_eval) + ' respecto de ' + a.anio],
+      ['Nota promedio ' + b.anio, f2(b.nota_prom), a.anio + ': ' + f2(a.nota_prom)]]);
+  }
+  // L: list of objects with .anio and .carreras (+ optional carreras_incl); approx: use incl when all mixed
+  function carGroups(o, approx){ const allMix = o.carreras.length === 1 && o.carreras[0].sigla === 'MIX'; return (approx && allMix) ? {list: o.carreras_incl, aprox: true} : {list: o.carreras, aprox: false}; }
+  function carChart(host, L, approx){
+    const keys = ORD.slice(); if (L.some(o => !carGroups(o, approx).aprox && o.carreras.some(g => g.sigla === 'MIX'))) keys.push('MIX');
+    const names = keys.map(k => k === 'MIX' ? 'Mixtas' : D.nombres[k]);
+    vbars(host, names, L.map((o, j) => { const G = carGroups(o, approx); return {
+      values: keys.map(k => { const g = G.list.find(x => x.sigla === k); return g ? g.p_aprob_insc : null; }),
+      color: () => YRC[j], op: () => G.aprox ? .45 : null,
+      tip: (i, v) => { const g = G.list.find(x => x.sigla === keys[i]); return [names[i] + ' · ' + o.anio + (G.aprox ? ' (aproximación)' : ''), f1(v) + ' % aprobó sobre inscriptos', f1(g.p_Abandonó + g.p_Ausente) + ' % no completó', f1(g.p_aprob_eval) + ' % aprobó entre evaluados', fi(g.inscriptos) + ' inscriptos · ' + g.comisiones + ' com.']; }}; }),
+      {max: 65, lab: v => Math.round(v), icons: keys.map(k => k), short: keys.map(k => CORTO[k]), aria: 'Aprobación por carrera'});
+    return keys;
+  }
+  function carTable(host, L, approx){
+    const keys = ORD.slice(); if (L.some(o => !carGroups(o, approx).aprox && o.carreras.some(g => g.sigla === 'MIX'))) keys.push('MIX');
+    gtable(host, keys, k => k === 'MIX' ? 'Comisiones mixtas' : D.nombres[k], L.map(o => k => carGroups(o, approx).list.find(g => g.sigla === k)), L.map(o => String(o.anio) + (carGroups(o, approx).aprox ? ' (aprox.)' : '')), true);
+  }
+  function turChart(host, L){
+    const T = ['Mañana','Tarde','Noche'];
+    vbars(host, T, L.map((o, j) => ({values: T.map(t => { const g = o.turnos.find(x => x.grupo === t); return g ? g.p_aprob_insc : null; }), color: () => YRC[j],
+      tip: (i, v) => { const g = o.turnos.find(x => x.grupo === T[i]); return [T[i] + ' · ' + o.anio, f1(v) + ' % aprobó sobre inscriptos', f1(g.p_Abandonó + g.p_Ausente) + ' % no completó', f1(g.p_aprob_eval) + ' % aprobó entre evaluados', fi(g.inscriptos) + ' inscriptos']; }})), {max: 65, lab: v => Math.round(v), aria: 'Aprobación por turno'});
+  }
+  function turTable(host, L){
+    const T = ['Mañana','Tarde','Noche'];
+    gtable(host, T, t => t, L.map(o => t => o.turnos.find(g => g.grupo === t)), L.map(o => String(o.anio)), false);
+  }
+  reg(() => {
+    cmpKpis(document.getElementById('ps-kpis'), PS);
+    stacked(document.getElementById('ps-cond'), PS.map(p => ({label: String(p.anio), d: p})));
+    carChart(document.getElementById('ps-car'), PS, false); carTable(document.getElementById('ps-cartab'), PS, false);
+    turChart(document.getElementById('ps-tur'), PS); turTable(document.getElementById('ps-turtab'), PS);
+    dots(document.getElementById('ps-dots'), PS.map(p => ({label: String(p.anio), values: p.comisiones_dist, color: css('--c-ps')})));
+    cmpKpis(document.getElementById('sc-kpis'), SC);
+    stacked(document.getElementById('sc-cond'), SC.map(p => ({label: String(p.anio), d: p})));
+    carChart(document.getElementById('sc-car'), SC, true); carTable(document.getElementById('sc-cartab'), SC, true);
+    turChart(document.getElementById('sc-tur'), SC); turTable(document.getElementById('sc-turtab'), SC);
+    dots(document.getElementById('sc-dots'), SC.map(p => ({label: String(p.anio), values: p.comisiones_dist, color: css('--c-sc')})));
+  });
+  reg(() => {
+    const A = D.anual, a = A[0], b = A[2];
+    kpis(document.getElementById('an-kpis'), [
+      ['Inscriptos 2026', fi(b.inscriptos), '+' + f1(100*(b.inscriptos/a.inscriptos-1)) + ' % respecto de 2024'],
+      ['Aprobaron 2026', f1(b.p_aprob_insc) + ' %', '2024: ' + f1(a.p_aprob_insc) + ' % · 2025: ' + f1(A[1].p_aprob_insc) + ' %'],
+      ['No completaron 2026', f1(b.p_Abandonó + b.p_Ausente) + ' %', '2024: ' + f1(a.p_Abandonó + a.p_Ausente) + ' %'],
+      ['Aprobación entre evaluados 2026', f1(b.p_aprob_eval) + ' %', '2024: ' + f1(a.p_aprob_eval) + ' %'],
+      ['Nota promedio 2026', f2(b.nota_prom), '2024: ' + f2(a.nota_prom)]]);
+    const yrs = ['2024','2025','2026'];
+    const s2 = (fn, lab) => [PS, SC].map((L, j) => ({values: L.map(fn), color: () => css(j ? '--c-sc' : '--c-ps'), tip: (i, v) => [(j ? 'Segundo cuatrimestre ' : 'Primer semestre ') + yrs[i], f1(v) + ' % ' + lab]}));
+    vbars(document.getElementById('an-apr'), yrs, s2(p => p.p_aprob_insc, 'aprobó'), {max: 60, lab: v => f1(v)});
+    vbars(document.getElementById('an-nc'), yrs, s2(p => Math.round(10*(p.p_Abandonó + p.p_Ausente))/10, 'no completó'), {max: 90, lab: v => f1(v)});
+    carChart(document.getElementById('an-car'), A, false);
+    turChart(document.getElementById('an-tur'), A); turTable(document.getElementById('an-turtab'), A);
+    stacked(document.getElementById('an-cond'), A.map(x => ({label: String(x.anio), d: x})));
+    const tb = document.getElementById('an-tab'); tb.replaceChildren();
+    D.periodos.forEach(p => tb.appendChild(el('tr', {}, ...[NAME(p), p.comisiones, fi(p.inscriptos), f1(p.p_Promocionó), f1(p.p_Regular), f1(p.p_Insuficiente), f1(p.p_Abandonó), f1(p.p_Ausente), f1(p.p_aprob_insc), f1(p.p_aprob_eval), f2(p.nota_prom)].map(v => el('td', {textContent: v})))));
+    A.forEach(x => { const r = el('tr', {}, ...['Total ' + x.anio, x.comisiones, fi(x.inscriptos), f1(x.p_Promocionó), f1(x.p_Regular), f1(x.p_Insuficiente), f1(x.p_Abandonó), f1(x.p_Ausente), f1(x.p_aprob_insc), f1(x.p_aprob_eval), f2(x.nota_prom)].map(v => el('td', {textContent: v}))); r.style.fontWeight = '600'; tb.appendChild(r); });
+  });
+
+  document.getElementById('lead').innerHTML = TXT.lead;
+  const tabs = document.querySelectorAll('.aa-tabs button');
+  tabs.forEach(t => t.addEventListener('click', () => {
+    tabs.forEach(x => x.setAttribute('aria-selected', x === t));
+    document.querySelectorAll('.aa-panel').forEach(p => p.hidden = p.id !== t.dataset.tab);
+    runAll();
+  }));
+  function runAll(){ draws.forEach(fn => fn()); }
+  runAll();
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(runAll, 150); });
+})();
+</script>
+</body>
+</html>
